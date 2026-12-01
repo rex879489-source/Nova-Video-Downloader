@@ -1,0 +1,477 @@
+{
+  "batch_download": {
+    "message": "批量下载"
+  },
+  "media_on_this_page": {
+    "message": "此页面上的媒体"
+  },
+  "select": {
+    "message": "选择"
+  },
+  "deselect": {
+    "message": "取消选择"
+  },
+  "select_all": {
+    "message": "全选"
+  },
+  "deselect_all": {
+    "message": "取消全选"
+  },
+  "items_count": {
+    "message": "$count$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "firefox_android_first_download_title": {
+    "message": "下载提示"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "受 Firefox 移动端 API 限制，下载进度达到 100% 后，请点击「保存到设备」以完成下载。别忘了哦"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "确认"
+  },
+  "android_save_guide_title": {
+    "message": "还差一步"
+  },
+  "android_save_guide_description": {
+    "message": "受 Firefox 限制，每次下载完成后，请点击「保存到设备」"
+  },
+  "android_save_to_device": {
+    "message": "保存到设备"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "change_location": {
+    "message": "更改"
+  },
+  "clear_completed": {
+    "message": "清除已完成的任务"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "collapse": {
+    "message": "折叠"
+  },
+  "copied": {
+    "message": "已复制"
+  },
+  "copy_audio_link": {
+    "message": "复制链接（仅音频）"
+  },
+  "copy_link": {
+    "message": "复制链接"
+  },
+  "copy_original_link": {
+    "message": "复制原页面链接"
+  },
+  "copy_video_link": {
+    "message": "复制链接（仅画面）"
+  },
+  "default_location": {
+    "message": "默认"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "delete_file_desc": {
+    "message": "该文件将被永久删除且无法恢复"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "移除下载记录？"
+  },
+  "firefox_android_remove_record": {
+    "message": "此操作只会移除这条记录。要删除视频，请打开 Firefox 中的「下载」。"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "delete_file_title": {
+    "message": "删除文件？"
+  },
+  "detection_filter": {
+    "message": "检测过滤器"
+  },
+  "disabled": {
+    "message": "已禁用"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "无法播放"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "受 Firefox for Android 限制，请从 Firefox「下载」中打开视频"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "确定"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "受 Firefox for Android 限制，每次下载完成后，请点击「保存到设备」。然后从 Firefox「下载」中打开已保存的视频。"
+  },
+  "theme_section": {
+    "message": "主题"
+  },
+  "theme_system": {
+    "message": "系统"
+  },
+  "theme_dark": {
+    "message": "深色"
+  },
+  "theme_light": {
+    "message": "浅色"
+  },
+  "display_video_button": {
+    "message": "显示视频按钮"
+  },
+  "download": {
+    "message": "下载"
+  },
+  "download_audio": {
+    "message": "下载音频"
+  },
+  "download_complete": {
+    "message": "下载完成"
+  },
+  "download_failed_retry": {
+    "message": "下载失败 请重试"
+  },
+  "download_failed_progress": {
+    "message": "下载失败。已下载 $progress$%",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "保存已下载的片段"
+  },
+  "download_location": {
+    "message": "下载位置"
+  },
+  "download_subdir_label": {
+    "message": "子目录"
+  },
+  "download_subdir_placeholder": {
+    "message": "视频/"
+  },
+  "downloads_section": {
+    "message": "下载"
+  },
+  "edit_title": {
+    "message": "编辑标题"
+  },
+  "empty_state_desc": {
+    "message": "打开含视频内容的网页即可开始检测，试试这些热门网站"
+  },
+  "empty_state_title": {
+    "message": "未检测到视频"
+  },
+  "enabled": {
+    "message": "已启用"
+  },
+  "exit": {
+    "message": "退出"
+  },
+  "expand": {
+    "message": "展开"
+  },
+  "ext_description": {
+    "message": "任意网站一键下载视频，支持 HLS、M3U8、DASH、直播、MP4、WebM，适配 TikTok、Instagram 等"
+  },
+  "ext_name": {
+    "message": "Nova 视频下载器"
+  },
+  "feedback": {
+    "message": "反馈"
+  },
+  "no_videos": {
+    "message": "没有视频？"
+  },
+  "no_video_detected_title": {
+    "message": "暂未检测到视频"
+  },
+  "no_video_detected_desc": {
+    "message": "请先播放视频（如有广告，请跳过或等待结束）。仍未检测到？请点击「$redetect$」，重试无效可「$feedback$」。",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "重新检测"
+  },
+  "report": {
+    "message": "反馈问题"
+  },
+  "reporting": {
+    "message": "反馈中..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "关闭"
+  },
+  "file_access_desc": {
+    "message": "更多格式，播放更流畅。只需在扩展设置中开启「允许访问文件网址」。"
+  },
+  "file_access_go_settings": {
+    "message": "前往设置"
+  },
+  "file_access_title": {
+    "message": "启用 Nova 网页播放器"
+  },
+  "file_access_use_system_player": {
+    "message": "使用系统播放器"
+  },
+  "file_access_view_downloads": {
+    "message": "查看所有已下载视频"
+  },
+  "finish": {
+    "message": "完成"
+  },
+  "if_available": {
+    "message": "(如果可用)"
+  },
+  "language_auto": {
+    "message": "自动（系统默认）"
+  },
+  "language_section": {
+    "message": "语言"
+  },
+  "live_download_tip": {
+    "message": "每个直播最多2小时"
+  },
+  "max_concurrent_downloads": {
+    "message": "最大并发下载数"
+  },
+  "min_file_size": {
+    "message": "最小文件大小"
+  },
+  "more": {
+    "message": "更多"
+  },
+  "open_folder": {
+    "message": "打开文件夹"
+  },
+  "or_min_duration": {
+    "message": "或最小持续时间"
+  },
+  "pause": {
+    "message": "暂停"
+  },
+  "play": {
+    "message": "播放"
+  },
+  "player_file_access_error": {
+    "message": "要使用 Nova 网页播放器，请在扩展设置中开启「允许访问文件网址」"
+  },
+  "playing_in_cast": {
+    "message": "视频正在投屏到 $device$。",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "正在处理…"
+  },
+  "quality_1080p": {
+    "message": "1080p（推荐）"
+  },
+  "quality_720p": {
+    "message": "720p（下载速度更快）"
+  },
+  "quality_highest": {
+    "message": "最高（最佳质量）"
+  },
+  "resume": {
+    "message": "恢复"
+  },
+  "retry": {
+    "message": "重试"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saving": {
+    "message": "正在保存..."
+  },
+  "searching_videos": {
+    "message": "正在搜索视频..."
+  },
+  "setting": {
+    "message": "设置"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "settings_default_player": {
+    "message": "默认播放器"
+  },
+  "settings_default_player_system": {
+    "message": "系统播放器"
+  },
+  "settings_default_player_system_tip": {
+    "message": "使用系统默认媒体播放器打开"
+  },
+  "settings_default_player_web": {
+    "message": "网页播放器"
+  },
+  "settings_default_player_web_tip": {
+    "message": "使用 Nova 网页播放器打开"
+  },
+  "settings_playback_shortcuts": {
+    "message": "播放快捷键"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "快捷键使用说明"
+  },
+  "shortcut_key_space": {
+    "message": "空格"
+  },
+  "shortcut_key_double_click": {
+    "message": "双击"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "两侧双击"
+  },
+  "shortcut_key_click_center": {
+    "message": "点击中央"
+  },
+  "shortcut_action_play_pause": {
+    "message": "播放 / 暂停"
+  },
+  "shortcut_action_seek": {
+    "message": "快退 / 快进"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10秒 / -10秒"
+  },
+  "shortcut_action_volume": {
+    "message": "音量增 / 减"
+  },
+  "shortcut_action_next_video": {
+    "message": "下一个视频"
+  },
+  "shortcut_action_prev_video": {
+    "message": "上一个视频"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "进入 / 退出全屏"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "开头 / 结尾"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "跳转到 0%–90%"
+  },
+  "shortcut_action_mute": {
+    "message": "静音 / 取消静音"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "打开画中画"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "播放速度"
+  },
+  "show_notification_complete": {
+    "message": "下载完成后显示通知"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "tooltip_clear_completed": {
+    "message": "清除已完成的下载"
+  },
+  "tooltip_delete_file": {
+    "message": "删除文件"
+  },
+  "tooltip_open_original_page": {
+    "message": "打开原始页面"
+  },
+  "tooltip_show_in_folder": {
+    "message": "在文件夹中显示"
+  },
+  "tooltip_web_player": {
+    "message": "Nova 网页播放器"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "翻译上传测试 - 请勿使用"
+  },
+  "unavailable": {
+    "message": "不可用"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "受 Chrome 应用商店政策限制"
+  },
+  "unit_kb": {
+    "message": "KB"
+  },
+  "unit_second": {
+    "message": "秒"
+  },
+  "version_section": {
+    "message": "版本"
+  },
+  "video_item": {
+    "message": "视频项目"
+  },
+  "video_preview": {
+    "message": "视频预览"
+  },
+  "video_quality": {
+    "message": "视频质量"
+  },
+  "websites_not_support": {
+    "message": "由于政策限制，视频无法处理"
+  },
+  "rate_us": {
+    "message": "给我们评分"
+  },
+  "rate_us_dismiss": {
+    "message": "关闭评分引导"
+  },
+  "rate_us_downloads_badge": {
+    "message": "100万+ 下载"
+  },
+  "rate_us_milestone": {
+    "message": "已成功下载 $count$ 个视频！",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "如果对你有帮助，五星好评对我们意义重大"
+  },
+  "player_decode_error": {
+    "message": "Chrome 无法解码此文件，系统播放器通常仍可正常播放。"
+  },
+  "player_show_in_folder": {
+    "message": "在文件夹中显示"
+  },
+  "add_playlist": {
+    "message": "添加到播放列表"
+  },
+  "open_in_sidebar": {
+    "message": "在侧边栏中打开"
+  },
+  "open_in_popup": {
+    "message": "在弹出窗口中打开"
+  }
+}
