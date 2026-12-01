@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "ডাউনলোড সংক্রান্ত বিজ্ঞপ্তি"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "মোবাইলের Firefox-এ API সীমাবদ্ধতার কারণে, ডাউনলোড 100% হলে প্রক্রিয়াটি সম্পূর্ণ করতে “ডিভাইসে সংরক্ষণ করুন”-এ ট্যাপ করুন। ভুলবেন না"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "নিশ্চিত করুন"
+  },
+  "android_save_guide_title": {
+    "message": "আর এক ধাপ"
+  },
+  "android_save_guide_description": {
+    "message": "Firefox-এর সীমাবদ্ধতার কারণে, প্রতিটি ডাউনলোড শেষ হলে「ডিভাইসে সংরক্ষণ করুন」এ ট্যাপ করুন"
+  },
+  "android_save_to_device": {
+    "message": "ডিভাইসে সংরক্ষণ করুন"
+  },
+  "back": {
+    "message": "ফিরে যান"
+  },
+  "cancel": {
+    "message": "বাতিল করুন"
+  },
+  "change_location": {
+    "message": "পরিবর্তন করুন"
+  },
+  "clear_completed": {
+    "message": "সম্পন্ন হয়েছে"
+  },
+  "close": {
+    "message": "বন্ধ করুন"
+  },
+  "collapse": {
+    "message": "সংকুচিত করুন"
+  },
+  "copied": {
+    "message": "কপি করা হয়েছে"
+  },
+  "copy_audio_link": {
+    "message": "লিঙ্ক কপি করুন (শুধু অডিও)"
+  },
+  "copy_link": {
+    "message": "লিঙ্ক কপি করুন"
+  },
+  "copy_original_link": {
+    "message": "মূল লিঙ্ক কপি করুন"
+  },
+  "copy_video_link": {
+    "message": "লিঙ্ক কপি করুন (শুধু ভিডিও)"
+  },
+  "default_location": {
+    "message": "ডিফল্ট"
+  },
+  "delete": {
+    "message": "মুছে ফেলুন"
+  },
+  "delete_file_desc": {
+    "message": "এই ফাইলটি স্থায়ীভাবে মুছে ফেলা হবে এবং পুনরুদ্ধার করা যাবে না"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "ডাউনলোডের রেকর্ড সরাবেন?"
+  },
+  "firefox_android_remove_record": {
+    "message": "এতে শুধু এই রেকর্ডটি সরানো হবে। ভিডিওটি মুছতে Firefox-এ ডাউনলোড খুলুন।"
+  },
+  "remove": {
+    "message": "সরান"
+  },
+  "delete_file_title": {
+    "message": "ফাইল মুছবেন?"
+  },
+  "detection_filter": {
+    "message": "ডিটেকশন ফিল্টার"
+  },
+  "disabled": {
+    "message": "অক্ষম"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "প্লেব্যাক উপলভ্য নয়"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "Android-এর জন্য Firefox-এর সীমাবদ্ধতার কারণে, অনুগ্রহ করে Firefox-এর ডাউনলোড থেকে ভিডিও খুলুন"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "ঠিক আছে"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "Firefox for Android-এর সীমাবদ্ধতার কারণে, প্রতিটি ডাউনলোড শেষ হলে「ডিভাইসে সংরক্ষণ করুন」এ ট্যাপ করুন। তারপর Firefox-এর「ডাউনলোড」থেকে সংরক্ষিত ভিডিওটি খুলুন।"
+  },
+  "theme_section": {
+    "message": "থিম"
+  },
+  "theme_system": {
+    "message": "সিস্টেম"
+  },
+  "theme_dark": {
+    "message": "ডার্ক"
+  },
+  "theme_light": {
+    "message": "লাইট"
+  },
+  "display_video_button": {
+    "message": "ভিডিও প্রদর্শন বোতাম"
+  },
+  "download": {
+    "message": "ডাউনলোড"
+  },
+  "download_audio": {
+    "message": "অডিও ডাউনলোড করুন"
+  },
+  "download_complete": {
+    "message": "ডাউনলোড সম্পন্ন"
+  },
+  "download_failed_retry": {
+    "message": "ডাউনলোড ব্যর্থ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন"
+  },
+  "download_failed_progress": {
+    "message": "ডাউনলোড $progress$%-এ ব্যর্থ হয়েছে",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "ডাউনলোড করা ক্লিপগুলো সংরক্ষণ করুন"
+  },
+  "download_location": {
+    "message": "ডাউনলোডের স্থান"
+  },
+  "download_subdir_label": {
+    "message": "সাবডিরেক্টরি"
+  },
+  "download_subdir_placeholder": {
+    "message": "ভিডিওগুলি/"
+  },
+  "downloads_section": {
+    "message": "ডাউনলোড"
+  },
+  "edit_title": {
+    "message": "শিরোনাম সম্পাদনা করুন"
+  },
+  "empty_state_desc": {
+    "message": "শনাক্তকরণ শুরু করতে ভিডিও সহ একটি ওয়েবপেজ খুলুন, জনপ্রিয় সাইটগুলো দেখুন"
+  },
+  "empty_state_title": {
+    "message": "কোনো ভিডিও শনাক্ত হয়নি"
+  },
+  "enabled": {
+    "message": "সক্রিয় করা হয়েছে"
+  },
+  "exit": {
+    "message": "বাহির হও"
+  },
+  "expand": {
+    "message": "বিস্তার করুন"
+  },
+  "ext_description": {
+    "message": "যেকোনো সাইট থেকে এক ক্লিকে ভিডিও ডাউনলোড। HLS, M3U8, DASH, লাইভ স্ট্রিম, MP4, WebM সমর্থিত। TikTok, Instagram সহ আরও সাইটে কাজ করে।"
+  },
+  "ext_name": {
+    "message": "Nova ভিডিও ডাউনলোডার"
+  },
+  "feedback": {
+    "message": "প্রতিক্রিয়া"
+  },
+  "no_videos": {
+    "message": "কোনো ভিডিও নেই?"
+  },
+  "no_video_detected_title": {
+    "message": "এখনও কোনো ভিডিও শনাক্ত হয়নি"
+  },
+  "no_video_detected_desc": {
+    "message": "ভিডিও চালান (বিজ্ঞাপন থাকলে স্কিপ করুন বা শেষ হওয়া পর্যন্ত অপেক্ষা করুন)। কিছু শনাক্ত না হলে «$redetect$»-এ ক্লিক করুন। তবুও ফল না এলে «$feedback$»-এ ক্লিক করুন।",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "আবার শনাক্ত করুন"
+  },
+  "report": {
+    "message": "সমস্যা রিপোর্ট করুন"
+  },
+  "reporting": {
+    "message": "পাঠানো হচ্ছে..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "বন্ধ করুন"
+  },
+  "file_access_desc": {
+    "message": "আরও ফরম্যাট, আরও ভালো প্লেব্যাক। এক্সটেনশন সেটিংসে \"ফাইল URLগুলিতে অ্যাক্সেস মঞ্জুর করুন\" চালু করুন।"
+  },
+  "file_access_go_settings": {
+    "message": "সেটিংসে যান"
+  },
+  "file_access_title": {
+    "message": "Nova Web Player চালু করুন"
+  },
+  "file_access_use_system_player": {
+    "message": "সিস্টেম প্লেয়ার ব্যবহার করুন"
+  },
+  "file_access_view_downloads": {
+    "message": "ডাউনলোড করা সব ভিডিও দেখুন"
+  },
+  "finish": {
+    "message": "সম্পন্ন"
+  },
+  "if_available": {
+    "message": "(যদি উপলব্ধ থাকে)"
+  },
+  "language_auto": {
+    "message": "অটো (সিস্টেম ডিফল্ট)"
+  },
+  "language_section": {
+    "message": "ভাষা"
+  },
+  "live_download_tip": {
+    "message": "প্রতি লাইভ স্ট্রিমে সর্বোচ্চ ২ ঘণ্টা"
+  },
+  "max_concurrent_downloads": {
+    "message": "সর্বোচ্চ সংখ্যক একই সময়ে ডাউনলোড"
+  },
+  "min_file_size": {
+    "message": "ন্যূনতম ফাইল আকার"
+  },
+  "more": {
+    "message": "আরও"
+  },
+  "open_folder": {
+    "message": "ফোল্ডার খুলুন"
+  },
+  "or_min_duration": {
+    "message": "অথবা সর্বনিম্ন সময়কাল"
+  },
+  "pause": {
+    "message": "বিরতি"
+  },
+  "play": {
+    "message": "খেলুন"
+  },
+  "player_file_access_error": {
+    "message": "Nova Web Player ব্যবহার করতে, এক্সটেনশন সেটিংসে \"ফাইল URLগুলিতে অ্যাক্সেস মঞ্জুর করুন\" সক্ষম করুন"
+  },
+  "playing_in_cast": {
+    "message": "ভিডিওটি $device$ এ কাস্ট হচ্ছে।",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "প্রক্রিয়াকরণ চলছে…"
+  },
+  "quality_1080p": {
+    "message": "1080p (সুপারিশ করা হয়েছে)"
+  },
+  "quality_720p": {
+    "message": "৭২০পি (দ্রুত ডাউনলোড)"
+  },
+  "quality_highest": {
+    "message": "সর্বোচ্চ (সেরা গুণমান)"
+  },
+  "resume": {
+    "message": "পুনরায় শুরু করুন"
+  },
+  "retry": {
+    "message": "পুনরায় চেষ্টা করুন"
+  },
+  "save": {
+    "message": "সংরক্ষণ করুন"
+  },
+  "saving": {
+    "message": "সংরক্ষণ করা হচ্ছে..."
+  },
+  "searching_videos": {
+    "message": "ভিডিওর জন্য অনুসন্ধান করা হচ্ছে..."
+  },
+  "setting": {
+    "message": "সেটিং"
+  },
+  "settings": {
+    "message": "সেটিংস"
+  },
+  "settings_default_player": {
+    "message": "ডিফল্ট প্লেয়ার"
+  },
+  "settings_default_player_system": {
+    "message": "সিস্টেম প্লেয়ার"
+  },
+  "settings_default_player_system_tip": {
+    "message": "আপনার ডিফল্ট মিডিয়া প্লেয়ার দিয়ে খুলুন"
+  },
+  "settings_default_player_web": {
+    "message": "ওয়েব প্লেয়ার"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Nova Web Player দিয়ে খুলুন"
+  },
+  "settings_playback_shortcuts": {
+    "message": "প্লেব্যাক শর্টকাট"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "শর্টকাট ব্যবহারের নির্দেশাবলী"
+  },
+  "shortcut_key_space": {
+    "message": "স্পেস"
+  },
+  "shortcut_key_double_click": {
+    "message": "ডাবল-ক্লিক"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "পাশে ডাবল-ক্লিক"
+  },
+  "shortcut_key_click_center": {
+    "message": "মাঝখানে ক্লিক"
+  },
+  "shortcut_action_play_pause": {
+    "message": "চালান / বিরতি"
+  },
+  "shortcut_action_seek": {
+    "message": "পিছনে / সামনে"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+১০সেকেন্ড / −১০সেকেন্ড"
+  },
+  "shortcut_action_volume": {
+    "message": "ভলিউম বাড়ান / কমান"
+  },
+  "shortcut_action_next_video": {
+    "message": "পরবর্তী ভিডিও"
+  },
+  "shortcut_action_prev_video": {
+    "message": "পূর্ববর্তী ভিডিও"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "ফুলস্ক্রিন চালু / বন্ধ"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "শুরু / শেষ"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "০%–৯০%-এ যান"
+  },
+  "shortcut_action_mute": {
+    "message": "মিউট / আনমিউট"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "পিআইপি খুলুন"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "প্লেব্যাক গতি"
+  },
+  "show_notification_complete": {
+    "message": "ডাউনলোড সম্পন্ন হলে বিজ্ঞপ্তি দেখান"
+  },
+  "stop": {
+    "message": "থামুন"
+  },
+  "tooltip_clear_completed": {
+    "message": "সম্পন্ন ডাউনলোডগুলি সাফ করুন"
+  },
+  "tooltip_delete_file": {
+    "message": "ফাইল মুছুন"
+  },
+  "tooltip_open_original_page": {
+    "message": "মূল পৃষ্ঠা খুলুন"
+  },
+  "tooltip_show_in_folder": {
+    "message": "ফোল্ডারে দেখান"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "অনুবাদ আপলোড পরীক্ষা - ব্যবহার করবেন না"
+  },
+  "unavailable": {
+    "message": "অপ্রাপ্য"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Chrome ওয়েব স্টোর নীতি অনুযায়ী সীমাবদ্ধ"
+  },
+  "unit_kb": {
+    "message": "কেবি"
+  },
+  "unit_second": {
+    "message": "সেকেন্ড"
+  },
+  "version_section": {
+    "message": "সংস্করণ"
+  },
+  "video_item": {
+    "message": "ভিডিও আইটেম"
+  },
+  "video_preview": {
+    "message": "ভিডিও প্রিভিউ"
+  },
+  "video_quality": {
+    "message": "ভিডিওর গুণমান"
+  },
+  "websites_not_support": {
+    "message": "নীতিগত সীমাবদ্ধতার কারণে ভিডিও প্রক্রিয়া করা যাবে না"
+  },
+  "rate_us": {
+    "message": "আমাদের রেট করুন"
+  },
+  "rate_us_dismiss": {
+    "message": "রেটিং আমন্ত্রণ বন্ধ করুন"
+  },
+  "rate_us_downloads_badge": {
+    "message": "১০ লাখ+ ইনস্টল"
+  },
+  "rate_us_milestone": {
+    "message": "$count$টি ভিডিও ডাউনলোড হয়েছে!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "যদি সহায়ক হয়, ৫-স্টার রিভিউ আমাদের জন্য অনেক অর্থবহ"
+  },
+  "player_decode_error": {
+    "message": "Chrome এই ফাইলটি ডিকোড করতে পারেনি। সিস্টেম প্লেয়ারে হয়তো চলতে পারে।"
+  },
+  "player_show_in_folder": {
+    "message": "ফোল্ডারে দেখান"
+  }
+}
