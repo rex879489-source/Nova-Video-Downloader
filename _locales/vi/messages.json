@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "Thông báo tải xuống"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "Do giới hạn API trong Firefox dành cho thiết bị di động, khi tải xuống đạt 100%, hãy nhấn “Lưu vào thiết bị” để hoàn tất quá trình. Đừng quên nhé"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "Xác nhận"
+  },
+  "android_save_guide_title": {
+    "message": "Thêm một bước nữa"
+  },
+  "android_save_guide_description": {
+    "message": "Do giới hạn của Firefox, hãy chạm vào「Lưu vào thiết bị」sau khi mỗi lượt tải xuống hoàn tất"
+  },
+  "android_save_to_device": {
+    "message": "Lưu vào thiết bị"
+  },
+  "back": {
+    "message": "Quay lại"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "change_location": {
+    "message": "Thay đổi"
+  },
+  "clear_completed": {
+    "message": "Xóa các mục đã hoàn thành"
+  },
+  "close": {
+    "message": "Đóng"
+  },
+  "collapse": {
+    "message": "Thu gọn"
+  },
+  "copied": {
+    "message": "Đã sao chép"
+  },
+  "copy_audio_link": {
+    "message": "Sao chép liên kết (chỉ âm thanh)"
+  },
+  "copy_link": {
+    "message": "Sao chép liên kết"
+  },
+  "copy_original_link": {
+    "message": "Sao chép liên kết gốc"
+  },
+  "copy_video_link": {
+    "message": "Sao chép liên kết (chỉ video)"
+  },
+  "default_location": {
+    "message": "Mặc định"
+  },
+  "delete": {
+    "message": "Xóa"
+  },
+  "delete_file_desc": {
+    "message": "Tệp này sẽ bị xóa vĩnh viễn và không thể khôi phục"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "Xóa mục này khỏi lịch sử tải xuống?"
+  },
+  "firefox_android_remove_record": {
+    "message": "Thao tác này chỉ xóa mục này. Để xóa video, hãy mở mục Tải xuống trong Firefox."
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "delete_file_title": {
+    "message": "Xóa tệp?"
+  },
+  "detection_filter": {
+    "message": "Bộ lọc phát hiện"
+  },
+  "disabled": {
+    "message": "Đã tắt"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "Không thể phát"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "Do các hạn chế của Firefox dành cho Android, vui lòng mở video từ mục Tải xuống của Firefox"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "OK"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "Do hạn chế của Firefox for Android, hãy chạm vào「Lưu vào thiết bị」sau khi mỗi lượt tải xuống hoàn tất. Sau đó, mở video đã lưu từ mục「Tải xuống」của Firefox."
+  },
+  "theme_section": {
+    "message": "Giao diện"
+  },
+  "theme_system": {
+    "message": "Hệ thống"
+  },
+  "theme_dark": {
+    "message": "Tối"
+  },
+  "theme_light": {
+    "message": "Sáng"
+  },
+  "display_video_button": {
+    "message": "Nút hiển thị video"
+  },
+  "download": {
+    "message": "Tải xuống"
+  },
+  "download_audio": {
+    "message": "Tải xuống âm thanh"
+  },
+  "download_complete": {
+    "message": "Tải xuống hoàn tất"
+  },
+  "download_failed_retry": {
+    "message": "Tải xuống không thành công. Vui lòng thử lại."
+  },
+  "download_failed_progress": {
+    "message": "Tải xuống thất bại ở mức $progress$%",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "Lưu các đoạn clip đã tải xuống"
+  },
+  "download_location": {
+    "message": "Vị trí tải xuống"
+  },
+  "download_subdir_label": {
+    "message": "Thư mục con"
+  },
+  "download_subdir_placeholder": {
+    "message": "Video/"
+  },
+  "downloads_section": {
+    "message": "Tải xuống"
+  },
+  "edit_title": {
+    "message": "Chỉnh sửa tiêu đề"
+  },
+  "empty_state_desc": {
+    "message": "Mở trang web có nội dung video để bắt đầu phát hiện, thử các trang phổ biến"
+  },
+  "empty_state_title": {
+    "message": "Không phát hiện video"
+  },
+  "enabled": {
+    "message": "Đã bật"
+  },
+  "exit": {
+    "message": "Thoát"
+  },
+  "expand": {
+    "message": "Mở rộng"
+  },
+  "ext_description": {
+    "message": "Tải video chỉ 1 cú nhấp từ mọi trang web. Hỗ trợ HLS (M3U8), DASH, livestream, MP4, WebM. Chạy trên TikTok, Instagram và hơn nữa"
+  },
+  "ext_name": {
+    "message": "Trình tải video Nova"
+  },
+  "feedback": {
+    "message": "Phản hồi"
+  },
+  "no_videos": {
+    "message": "Không có video?"
+  },
+  "no_video_detected_title": {
+    "message": "Chưa phát hiện video"
+  },
+  "no_video_detected_desc": {
+    "message": "Hãy phát video (nếu có quảng cáo, hãy bỏ qua hoặc đợi đến khi kết thúc). Nếu vẫn chưa phát hiện, hãy nhấn «$redetect$». Vẫn không có kết quả? Hãy nhấn «$feedback$».",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Phát hiện lại"
+  },
+  "report": {
+    "message": "Phản hồi sự cố"
+  },
+  "reporting": {
+    "message": "Đang gửi..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "Đóng"
+  },
+  "file_access_desc": {
+    "message": "Nhiều định dạng hơn, phát lại mượt hơn. Chỉ cần bật \"Cho phép truy cập vào các URL của tệp\" trong cài đặt tiện ích mở rộng."
+  },
+  "file_access_go_settings": {
+    "message": "Đến Cài đặt"
+  },
+  "file_access_title": {
+    "message": "Bật Nova Web Player"
+  },
+  "file_access_use_system_player": {
+    "message": "Dùng trình phát hệ thống"
+  },
+  "file_access_view_downloads": {
+    "message": "Xem tất cả video đã tải xuống"
+  },
+  "finish": {
+    "message": "Hoàn tất"
+  },
+  "if_available": {
+    "message": "(nếu có sẵn)"
+  },
+  "language_auto": {
+    "message": "Tự động (Mặc định của hệ thống)"
+  },
+  "language_section": {
+    "message": "Ngôn ngữ"
+  },
+  "live_download_tip": {
+    "message": "Tối đa 2 giờ cho mỗi luồng phát trực tiếp"
+  },
+  "max_concurrent_downloads": {
+    "message": "Số lượng tải xuống đồng thời tối đa"
+  },
+  "min_file_size": {
+    "message": "Kích thước tệp tối thiểu"
+  },
+  "more": {
+    "message": "Thêm"
+  },
+  "open_folder": {
+    "message": "Mở thư mục"
+  },
+  "or_min_duration": {
+    "message": "hoặc Thời lượng tối thiểu"
+  },
+  "pause": {
+    "message": "Tạm dừng"
+  },
+  "play": {
+    "message": "Phát"
+  },
+  "player_file_access_error": {
+    "message": "Để sử dụng Nova Web Player, hãy bật \"Cho phép truy cập vào các URL của tệp\" trong cài đặt tiện ích mở rộng"
+  },
+  "playing_in_cast": {
+    "message": "Video đang phát tới $device$.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "Đang xử lý…"
+  },
+  "quality_1080p": {
+    "message": "1080p (Được Khuyến Nghị)"
+  },
+  "quality_720p": {
+    "message": "720p (Tải xuống nhanh hơn)"
+  },
+  "quality_highest": {
+    "message": "Cao nhất (Chất lượng tốt nhất)"
+  },
+  "resume": {
+    "message": "Tiếp tục"
+  },
+  "retry": {
+    "message": "Thử lại"
+  },
+  "save": {
+    "message": "Lưu"
+  },
+  "saving": {
+    "message": "Đang lưu..."
+  },
+  "searching_videos": {
+    "message": "Đang tìm kiếm video..."
+  },
+  "setting": {
+    "message": "Cài đặt"
+  },
+  "settings": {
+    "message": "Cài đặt"
+  },
+  "settings_default_player": {
+    "message": "Trình phát mặc định"
+  },
+  "settings_default_player_system": {
+    "message": "Trình phát hệ thống"
+  },
+  "settings_default_player_system_tip": {
+    "message": "Mở bằng trình phát phương tiện mặc định của bạn"
+  },
+  "settings_default_player_web": {
+    "message": "Trình phát web"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Mở bằng Nova Web Player"
+  },
+  "settings_playback_shortcuts": {
+    "message": "Phím tắt phát lại"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "Hướng dẫn sử dụng phím tắt"
+  },
+  "shortcut_key_space": {
+    "message": "Phím cách"
+  },
+  "shortcut_key_double_click": {
+    "message": "Nhấp đúp"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "Nhấp đúp hai bên"
+  },
+  "shortcut_key_click_center": {
+    "message": "Nhấp giữa"
+  },
+  "shortcut_action_play_pause": {
+    "message": "Phát / Tạm dừng"
+  },
+  "shortcut_action_seek": {
+    "message": "Tua lại / Tua tới"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10 giây / −10 giây"
+  },
+  "shortcut_action_volume": {
+    "message": "Tăng / Giảm âm lượng"
+  },
+  "shortcut_action_next_video": {
+    "message": "Video tiếp theo"
+  },
+  "shortcut_action_prev_video": {
+    "message": "Video trước"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "Vào / Thoát toàn màn hình"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "Đầu / Cuối"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "Nhảy tới 0%–90%"
+  },
+  "shortcut_action_mute": {
+    "message": "Tắt / Bật tiếng"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "Mở hình trong hình"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "Tốc độ phát"
+  },
+  "show_notification_complete": {
+    "message": "Hiển thị thông báo khi quá trình tải xuống hoàn tất"
+  },
+  "stop": {
+    "message": "Dừng"
+  },
+  "tooltip_clear_completed": {
+    "message": "Xóa các tải xuống đã hoàn thành"
+  },
+  "tooltip_delete_file": {
+    "message": "Xóa tệp"
+  },
+  "tooltip_open_original_page": {
+    "message": "Mở trang gốc"
+  },
+  "tooltip_show_in_folder": {
+    "message": "Hiện trong thư mục"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "Bài kiểm tra tải lên bản dịch - không sử dụng"
+  },
+  "unavailable": {
+    "message": "Không khả dụng"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Bị hạn chế bởi chính sách của Cửa hàng Chrome trực tuyến"
+  },
+  "unit_kb": {
+    "message": "KB"
+  },
+  "unit_second": {
+    "message": "Giây"
+  },
+  "version_section": {
+    "message": "Phiên bản"
+  },
+  "video_item": {
+    "message": "Mục video"
+  },
+  "video_preview": {
+    "message": "Xem trước video"
+  },
+  "video_quality": {
+    "message": "Chất lượng video"
+  },
+  "websites_not_support": {
+    "message": "Video không thể được xử lý do các hạn chế chính sách"
+  },
+  "rate_us": {
+    "message": "Đánh giá chúng tôi"
+  },
+  "rate_us_dismiss": {
+    "message": "Đóng lời mời đánh giá"
+  },
+  "rate_us_downloads_badge": {
+    "message": "1M+ lượt cài"
+  },
+  "rate_us_milestone": {
+    "message": "Đã tải $count$ video!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "Nếu hữu ích, đánh giá 5 sao sẽ rất ý nghĩa với chúng tôi"
+  },
+  "player_decode_error": {
+    "message": "Chrome không thể giải mã tệp này. Có thể vẫn phát được bằng trình phát hệ thống."
+  },
+  "player_show_in_folder": {
+    "message": "Hiện trong thư mục"
+  }
+}
