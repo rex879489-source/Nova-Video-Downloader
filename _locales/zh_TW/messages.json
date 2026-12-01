@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "下載提示"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "受 Firefox 行動版 API 限制，下載進度達到 100% 後，請點選「儲存至裝置」以完成下載。別忘了喔"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "確認"
+  },
+  "android_save_guide_title": {
+    "message": "還差一步"
+  },
+  "android_save_guide_description": {
+    "message": "受 Firefox 限制，每次下載完成後，請點選「儲存至裝置」"
+  },
+  "android_save_to_device": {
+    "message": "儲存至裝置"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "change_location": {
+    "message": "更改"
+  },
+  "clear_completed": {
+    "message": "清除已完成的"
+  },
+  "close": {
+    "message": "關閉"
+  },
+  "collapse": {
+    "message": "摺疊"
+  },
+  "copied": {
+    "message": "已複製"
+  },
+  "copy_audio_link": {
+    "message": "複製連結（僅音訊）"
+  },
+  "copy_link": {
+    "message": "複製連結"
+  },
+  "copy_original_link": {
+    "message": "複製原頁面連結"
+  },
+  "copy_video_link": {
+    "message": "複製連結（僅畫面）"
+  },
+  "default_location": {
+    "message": "預設"
+  },
+  "delete": {
+    "message": "刪除"
+  },
+  "delete_file_desc": {
+    "message": "此檔案將被永久刪除且無法復原"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "移除下載紀錄？"
+  },
+  "firefox_android_remove_record": {
+    "message": "此操作只會移除這筆紀錄。若要刪除影片，請開啟 Firefox 中的「下載」。"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "delete_file_title": {
+    "message": "刪除檔案？"
+  },
+  "detection_filter": {
+    "message": "偵測篩選"
+  },
+  "disabled": {
+    "message": "已禁用"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "無法播放"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "受 Firefox for Android 限制，請從 Firefox「下載」中開啟影片"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "確定"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "受 Firefox for Android 限制，每次下載完成後，請點選「儲存至裝置」。然後從 Firefox「下載」中開啟已儲存的影片。"
+  },
+  "theme_section": {
+    "message": "主題"
+  },
+  "theme_system": {
+    "message": "系統"
+  },
+  "theme_dark": {
+    "message": "深色"
+  },
+  "theme_light": {
+    "message": "淺色"
+  },
+  "display_video_button": {
+    "message": "顯示視頻按鈕"
+  },
+  "download": {
+    "message": "下載"
+  },
+  "download_audio": {
+    "message": "下載音訊"
+  },
+  "download_complete": {
+    "message": "下載完成"
+  },
+  "download_failed_retry": {
+    "message": "下載失敗。請再試一次"
+  },
+  "download_failed_progress": {
+    "message": "下載失敗。已下載 $progress$%",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "儲存已下載的片段"
+  },
+  "download_location": {
+    "message": "下載位置"
+  },
+  "download_subdir_label": {
+    "message": "子目錄"
+  },
+  "download_subdir_placeholder": {
+    "message": "影片/"
+  },
+  "downloads_section": {
+    "message": "下載"
+  },
+  "edit_title": {
+    "message": "編輯標題"
+  },
+  "empty_state_desc": {
+    "message": "開啟含影片內容的網頁即可開始偵測，試試這些熱門網站"
+  },
+  "empty_state_title": {
+    "message": "未偵測到影片"
+  },
+  "enabled": {
+    "message": "已啟用"
+  },
+  "exit": {
+    "message": "退出"
+  },
+  "expand": {
+    "message": "展開"
+  },
+  "ext_description": {
+    "message": "從任何網站一鍵下載影片，支援 HLS、M3U8、DASH、MP4、WebM 及直播串流，適用 TikTok、Instagram 等平台"
+  },
+  "ext_name": {
+    "message": "Nova 影片下載器"
+  },
+  "feedback": {
+    "message": "反饋"
+  },
+  "no_videos": {
+    "message": "沒有影片？"
+  },
+  "no_video_detected_title": {
+    "message": "暫未偵測到影片"
+  },
+  "no_video_detected_desc": {
+    "message": "請先播放影片（如有廣告，請跳過或等待結束）。仍未偵測到？請點擊「$redetect$」，重試無效可「$feedback$」。",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "重新偵測"
+  },
+  "report": {
+    "message": "回報問題"
+  },
+  "reporting": {
+    "message": "回報中..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "關閉"
+  },
+  "file_access_desc": {
+    "message": "更多格式，更佳播放體驗。只需在擴充功能設定中開啟「允許存取檔案網址」即可。"
+  },
+  "file_access_go_settings": {
+    "message": "前往設定"
+  },
+  "file_access_title": {
+    "message": "啟用 Nova 網頁播放器"
+  },
+  "file_access_use_system_player": {
+    "message": "使用系統播放器"
+  },
+  "file_access_view_downloads": {
+    "message": "查看所有已下載影片"
+  },
+  "finish": {
+    "message": "完成"
+  },
+  "if_available": {
+    "message": "(若可用)"
+  },
+  "language_auto": {
+    "message": "自動（系統預設）"
+  },
+  "language_section": {
+    "message": "語言"
+  },
+  "live_download_tip": {
+    "message": "每場直播最多2小時"
+  },
+  "max_concurrent_downloads": {
+    "message": "最大同時下載數"
+  },
+  "min_file_size": {
+    "message": "最小檔案大小"
+  },
+  "more": {
+    "message": "更多"
+  },
+  "open_folder": {
+    "message": "打開資料夾"
+  },
+  "or_min_duration": {
+    "message": "或最小持續時間"
+  },
+  "pause": {
+    "message": "暫停"
+  },
+  "play": {
+    "message": "播放"
+  },
+  "player_file_access_error": {
+    "message": "要使用 Nova 網頁播放器，請在擴充功能設定中開啟「允許存取檔案網址」"
+  },
+  "playing_in_cast": {
+    "message": "視頻正在投射到 $device$。",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "處理中…"
+  },
+  "quality_1080p": {
+    "message": "1080p（推薦）"
+  },
+  "quality_720p": {
+    "message": "720p（更快的下載）"
+  },
+  "quality_highest": {
+    "message": "最高 (最佳品質)"
+  },
+  "resume": {
+    "message": "繼續"
+  },
+  "retry": {
+    "message": "重試"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saving": {
+    "message": "儲存中..."
+  },
+  "searching_videos": {
+    "message": "正在搜尋影片..."
+  },
+  "setting": {
+    "message": "設置"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "settings_default_player": {
+    "message": "預設播放器"
+  },
+  "settings_default_player_system": {
+    "message": "系統播放器"
+  },
+  "settings_default_player_system_tip": {
+    "message": "使用系統預設媒體播放器開啟"
+  },
+  "settings_default_player_web": {
+    "message": "網頁播放器"
+  },
+  "settings_default_player_web_tip": {
+    "message": "使用 Nova 網頁播放器開啟"
+  },
+  "settings_playback_shortcuts": {
+    "message": "播放快捷鍵"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "快捷鍵使用說明"
+  },
+  "shortcut_key_space": {
+    "message": "空白鍵"
+  },
+  "shortcut_key_double_click": {
+    "message": "雙擊"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "兩側雙擊"
+  },
+  "shortcut_key_click_center": {
+    "message": "點擊中央"
+  },
+  "shortcut_action_play_pause": {
+    "message": "播放 / 暫停"
+  },
+  "shortcut_action_seek": {
+    "message": "快退 / 快進"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10秒 / −10秒"
+  },
+  "shortcut_action_volume": {
+    "message": "音量增 / 減"
+  },
+  "shortcut_action_next_video": {
+    "message": "下一個影片"
+  },
+  "shortcut_action_prev_video": {
+    "message": "上一個影片"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "進入 / 退出全螢幕"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "開頭 / 結尾"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "跳至 0%–90%"
+  },
+  "shortcut_action_mute": {
+    "message": "靜音 / 取消靜音"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "開啟畫中畫"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "播放速度"
+  },
+  "show_notification_complete": {
+    "message": "下載完成時顯示通知"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "tooltip_clear_completed": {
+    "message": "清除已完成的下載"
+  },
+  "tooltip_delete_file": {
+    "message": "刪除檔案"
+  },
+  "tooltip_open_original_page": {
+    "message": "開啟原始頁面"
+  },
+  "tooltip_show_in_folder": {
+    "message": "在資料夾中顯示"
+  },
+  "tooltip_web_player": {
+    "message": "Nova 網頁播放器"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "翻譯上傳測試 - 請勿使用"
+  },
+  "unavailable": {
+    "message": "無法使用"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "受 Chrome 線上應用程式商店政策所限"
+  },
+  "unit_kb": {
+    "message": "KB"
+  },
+  "unit_second": {
+    "message": "秒"
+  },
+  "version_section": {
+    "message": "版本"
+  },
+  "video_item": {
+    "message": "視頻項目"
+  },
+  "video_preview": {
+    "message": "視頻預覽"
+  },
+  "video_quality": {
+    "message": "視頻質量"
+  },
+  "websites_not_support": {
+    "message": "由於政策限制，無法處理視頻"
+  },
+  "rate_us": {
+    "message": "給我們評分"
+  },
+  "rate_us_dismiss": {
+    "message": "關閉評分引導"
+  },
+  "rate_us_downloads_badge": {
+    "message": "100萬+ 下載"
+  },
+  "rate_us_milestone": {
+    "message": "已成功下載 $count$ 個影片！",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "如果對你有幫助，五星好評對我們意義重大"
+  },
+  "player_decode_error": {
+    "message": "Chrome 無法解碼此檔案，系統播放器通常仍可正常播放。"
+  },
+  "player_show_in_folder": {
+    "message": "在資料夾中顯示"
+  }
+}
