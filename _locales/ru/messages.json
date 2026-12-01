@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "Уведомление о загрузке"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "Из-за ограничений API в мобильном Firefox, когда загрузка достигнет 100%, нажмите «Сохранить на устройство», чтобы завершить процесс. Не забудьте"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "Подтвердить"
+  },
+  "android_save_guide_title": {
+    "message": "Ещё один шаг"
+  },
+  "android_save_guide_description": {
+    "message": "Из-за ограничений Firefox нажимайте «Сохранить на устройство» после завершения каждой загрузки"
+  },
+  "android_save_to_device": {
+    "message": "Сохранить на устройство"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "change_location": {
+    "message": "Изменить"
+  },
+  "clear_completed": {
+    "message": "Завершено"
+  },
+  "close": {
+    "message": "Закрыть"
+  },
+  "collapse": {
+    "message": "Свернуть"
+  },
+  "copied": {
+    "message": "Скопировано"
+  },
+  "copy_audio_link": {
+    "message": "Копировать ссылку (только аудио)"
+  },
+  "copy_link": {
+    "message": "Копировать ссылку"
+  },
+  "copy_original_link": {
+    "message": "Копировать исходную ссылку"
+  },
+  "copy_video_link": {
+    "message": "Копировать ссылку (только видео)"
+  },
+  "default_location": {
+    "message": "По умолчанию"
+  },
+  "delete": {
+    "message": "Удалить"
+  },
+  "delete_file_desc": {
+    "message": "Этот файл будет удалён безвозвратно и не подлежит восстановлению"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "Убрать запись о загрузке?"
+  },
+  "firefox_android_remove_record": {
+    "message": "Будет убрана только эта запись. Чтобы удалить видео, откройте «Загрузки» в Firefox."
+  },
+  "remove": {
+    "message": "Убрать"
+  },
+  "delete_file_title": {
+    "message": "Удалить файл?"
+  },
+  "detection_filter": {
+    "message": "Фильтр обнаружения"
+  },
+  "disabled": {
+    "message": "Отключено"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "Воспроизведение недоступно"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "Из-за ограничений Firefox для Android открывайте видео из раздела «Загрузки» в Firefox"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "ОК"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "Из-за ограничений Firefox для Android после завершения каждой загрузки нажмите「Сохранить на устройство」. Затем откройте сохранённое видео в разделе「Загрузки」Firefox."
+  },
+  "theme_section": {
+    "message": "Тема"
+  },
+  "theme_system": {
+    "message": "Системная"
+  },
+  "theme_dark": {
+    "message": "Тёмная"
+  },
+  "theme_light": {
+    "message": "Светлая"
+  },
+  "display_video_button": {
+    "message": "Кнопка воспроизведения видео"
+  },
+  "download": {
+    "message": "Скачать"
+  },
+  "download_audio": {
+    "message": "Скачать аудио"
+  },
+  "download_complete": {
+    "message": "Загрузка завершена"
+  },
+  "download_failed_retry": {
+    "message": "Загрузка не удалась. Пожалуйста, попробуйте еще раз"
+  },
+  "download_failed_progress": {
+    "message": "Загрузка не удалась. Загружено $progress$%",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "Сохранить загруженные фрагменты"
+  },
+  "download_location": {
+    "message": "Место загрузки"
+  },
+  "download_subdir_label": {
+    "message": "Подкаталог"
+  },
+  "download_subdir_placeholder": {
+    "message": "Видеозаписи/"
+  },
+  "downloads_section": {
+    "message": "Загрузки"
+  },
+  "edit_title": {
+    "message": "Изменить название"
+  },
+  "empty_state_desc": {
+    "message": "Откройте веб-страницу с видео, чтобы начать обнаружение. Попробуйте популярные сайты"
+  },
+  "empty_state_title": {
+    "message": "Видео не найдены"
+  },
+  "enabled": {
+    "message": "Включено"
+  },
+  "exit": {
+    "message": "Выход"
+  },
+  "expand": {
+    "message": "Развернуть"
+  },
+  "ext_description": {
+    "message": "Скачивайте видео с любого сайта в один клик. Поддержка HLS, M3U8, DASH, прямых трансляций, MP4, WebM. TikTok, Instagram и другие"
+  },
+  "ext_name": {
+    "message": "Nova Видео загрузчик"
+  },
+  "feedback": {
+    "message": "Отзыв"
+  },
+  "no_videos": {
+    "message": "Нет видео?"
+  },
+  "no_video_detected_title": {
+    "message": "Видео пока не обнаружено"
+  },
+  "no_video_detected_desc": {
+    "message": "Воспроизведите видео (пропустите рекламу или дождитесь её окончания). Если ничего не обнаружено, нажмите «$redetect$». Всё ещё нет результата? Нажмите «$feedback$».",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Обнаружить снова"
+  },
+  "report": {
+    "message": "Сообщить о проблеме"
+  },
+  "reporting": {
+    "message": "Отправка..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "Закрыть"
+  },
+  "file_access_desc": {
+    "message": "Больше форматов, лучше воспроизведение. Просто включите «Разрешить открывать локальные файлы по ссылкам» в настройках расширения."
+  },
+  "file_access_go_settings": {
+    "message": "Перейти в настройки"
+  },
+  "file_access_title": {
+    "message": "Включить веб-плеер Nova"
+  },
+  "file_access_use_system_player": {
+    "message": "Использовать системный плеер"
+  },
+  "file_access_view_downloads": {
+    "message": "Показать все скачанные видео"
+  },
+  "finish": {
+    "message": "Завершено"
+  },
+  "if_available": {
+    "message": "(если доступно)"
+  },
+  "language_auto": {
+    "message": "Авто (По умолчанию системы)"
+  },
+  "language_section": {
+    "message": "Язык"
+  },
+  "live_download_tip": {
+    "message": "До 2 часов на одну прямую трансляцию"
+  },
+  "max_concurrent_downloads": {
+    "message": "Максимальное количество одновременных загрузок"
+  },
+  "min_file_size": {
+    "message": "Минимальный размер файла"
+  },
+  "more": {
+    "message": "Больше"
+  },
+  "open_folder": {
+    "message": "Открыть папку"
+  },
+  "or_min_duration": {
+    "message": "или минимальная продолжительность"
+  },
+  "pause": {
+    "message": "Пауза"
+  },
+  "play": {
+    "message": "Воспроизвести"
+  },
+  "player_file_access_error": {
+    "message": "Чтобы использовать Nova Web Player, включите «Разрешить открывать локальные файлы по ссылкам» в настройках расширения"
+  },
+  "playing_in_cast": {
+    "message": "Видео транслируется на $device$.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "Выполняется обработка…"
+  },
+  "quality_1080p": {
+    "message": "1080p (рекомендуется)"
+  },
+  "quality_720p": {
+    "message": "720p (Более быстрая загрузка)"
+  },
+  "quality_highest": {
+    "message": "Высочайшее (лучшее качество)"
+  },
+  "resume": {
+    "message": "Продолжить"
+  },
+  "retry": {
+    "message": "Повторите попытку"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "saving": {
+    "message": "Сохранение..."
+  },
+  "searching_videos": {
+    "message": "Поиск видео..."
+  },
+  "setting": {
+    "message": "Настройка"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "settings_default_player": {
+    "message": "Плеер по умолчанию"
+  },
+  "settings_default_player_system": {
+    "message": "Системный плеер"
+  },
+  "settings_default_player_system_tip": {
+    "message": "Открыть в вашем медиаплеере по умолчанию"
+  },
+  "settings_default_player_web": {
+    "message": "Веб-плеер"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Открыть в Nova Web Player"
+  },
+  "settings_playback_shortcuts": {
+    "message": "Горячие клавиши воспроизведения"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "Инструкция по использованию горячих клавиш"
+  },
+  "shortcut_key_space": {
+    "message": "Пробел"
+  },
+  "shortcut_key_double_click": {
+    "message": "Двойной щелчок"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "Двойной щелчок по бокам"
+  },
+  "shortcut_key_click_center": {
+    "message": "Щелчок по центру"
+  },
+  "shortcut_action_play_pause": {
+    "message": "Воспроизведение / Пауза"
+  },
+  "shortcut_action_seek": {
+    "message": "Назад / Вперёд"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10 с / −10 с"
+  },
+  "shortcut_action_volume": {
+    "message": "Громкость + / −"
+  },
+  "shortcut_action_next_video": {
+    "message": "Следующее видео"
+  },
+  "shortcut_action_prev_video": {
+    "message": "Предыдущее видео"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "Полный экран вкл / выкл"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "Начало / Конец"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "Перейти к 0%–90%"
+  },
+  "shortcut_action_mute": {
+    "message": "Без звука / Со звуком"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "Открыть картинку в картинке"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "Скорость воспроизведения"
+  },
+  "show_notification_complete": {
+    "message": "Показывать уведомление после завершения загрузки"
+  },
+  "stop": {
+    "message": "Остановить"
+  },
+  "tooltip_clear_completed": {
+    "message": "Очистить завершённые загрузки"
+  },
+  "tooltip_delete_file": {
+    "message": "Удалить файл"
+  },
+  "tooltip_open_original_page": {
+    "message": "Открыть исходную страницу"
+  },
+  "tooltip_show_in_folder": {
+    "message": "Показать в папке"
+  },
+  "tooltip_web_player": {
+    "message": "Веб-плеер Nova"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "Тест загрузки перевода - не использовать"
+  },
+  "unavailable": {
+    "message": "Недоступно"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Ограничено правилами Интернет-магазина Chrome"
+  },
+  "unit_kb": {
+    "message": "КБ"
+  },
+  "unit_second": {
+    "message": "Секунда"
+  },
+  "version_section": {
+    "message": "Версия"
+  },
+  "video_item": {
+    "message": "Видео"
+  },
+  "video_preview": {
+    "message": "Предварительный просмотр видео"
+  },
+  "video_quality": {
+    "message": "Качество видео"
+  },
+  "websites_not_support": {
+    "message": "Видео не может быть обработано из-за ограничений политики"
+  },
+  "rate_us": {
+    "message": "Оцените нас"
+  },
+  "rate_us_dismiss": {
+    "message": "Закрыть предложение оценить"
+  },
+  "rate_us_downloads_badge": {
+    "message": "1M+ установок"
+  },
+  "rate_us_milestone": {
+    "message": "Скачано $count$ видео!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "Если расширение помогло, оценка в 5 звёзд будет очень важна для нас"
+  },
+  "player_decode_error": {
+    "message": "Chrome не удалось декодировать этот файл. Его всё ещё можно воспроизвести в системном проигрывателе."
+  },
+  "player_show_in_folder": {
+    "message": "Показать в папке"
+  }
+}
