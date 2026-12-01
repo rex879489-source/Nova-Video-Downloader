@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "إشعار التنزيل"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "بسبب قيود واجهة برمجة التطبيقات في Firefox للجوال، عندما يصل التنزيل إلى 100%، يُرجى النقر على «حفظ على الجهاز» لإكمال العملية. لا تنسَ"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "تأكيد"
+  },
+  "android_save_guide_title": {
+    "message": "خطوة أخيرة"
+  },
+  "android_save_guide_description": {
+    "message": "بسبب قيود Firefox، انقر على «حفظ على الجهاز» بعد اكتمال كل تنزيل"
+  },
+  "android_save_to_device": {
+    "message": "حفظ على الجهاز"
+  },
+  "back": {
+    "message": "عودة"
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "change_location": {
+    "message": "تغيير"
+  },
+  "clear_completed": {
+    "message": "مسح المكتمل"
+  },
+  "close": {
+    "message": "إغلاق"
+  },
+  "collapse": {
+    "message": "انهيار"
+  },
+  "copied": {
+    "message": "تم النسخ"
+  },
+  "copy_audio_link": {
+    "message": "نسخ الرابط (الصوت فقط)"
+  },
+  "copy_link": {
+    "message": "نسخ الرابط"
+  },
+  "copy_original_link": {
+    "message": "نسخ الرابط الأصلي"
+  },
+  "copy_video_link": {
+    "message": "نسخ الرابط (الفيديو فقط)"
+  },
+  "default_location": {
+    "message": "افتراضي"
+  },
+  "delete": {
+    "message": "حذف"
+  },
+  "delete_file_desc": {
+    "message": "سيتم حذف هذا الملف نهائيًا ولا يمكن استرداده"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "هل تريد إزالة سجل التنزيل؟"
+  },
+  "firefox_android_remove_record": {
+    "message": "سيُزال هذا السجل فقط. لحذف الفيديو، افتح «التنزيلات» في Firefox."
+  },
+  "remove": {
+    "message": "إزالة"
+  },
+  "delete_file_title": {
+    "message": "حذف الملف؟"
+  },
+  "detection_filter": {
+    "message": "مرشح الكشف"
+  },
+  "disabled": {
+    "message": "معطل"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "التشغيل غير متاح"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "بسبب قيود Firefox لنظام Android، يُرجى فتح مقاطع الفيديو من «التنزيلات» في Firefox"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "حسنًا"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "بسبب قيود Firefox لنظام Android، انقر على「حفظ على الجهاز」بعد اكتمال كل تنزيل. ثم افتح الفيديو المحفوظ من「التنزيلات」في Firefox."
+  },
+  "theme_section": {
+    "message": "المظهر"
+  },
+  "theme_system": {
+    "message": "النظام"
+  },
+  "theme_dark": {
+    "message": "داكن"
+  },
+  "theme_light": {
+    "message": "فاتح"
+  },
+  "display_video_button": {
+    "message": "زر عرض الفيديو"
+  },
+  "download": {
+    "message": "تحميل"
+  },
+  "download_audio": {
+    "message": "تحميل الصوت"
+  },
+  "download_complete": {
+    "message": "اكتمل التنزيل"
+  },
+  "download_failed_retry": {
+    "message": "فشل التنزيل. يرجى المحاولة مرة أخرى"
+  },
+  "download_failed_progress": {
+    "message": "فشل التنزيل. تم تنزيل $progress$%",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "حفظ المقاطع التي تم تنزيلها"
+  },
+  "download_location": {
+    "message": "موقع التنزيل"
+  },
+  "download_subdir_label": {
+    "message": "الدليل الفرعي"
+  },
+  "download_subdir_placeholder": {
+    "message": "فيديوهات/"
+  },
+  "downloads_section": {
+    "message": "التنزيلات"
+  },
+  "edit_title": {
+    "message": "تعديل العنوان"
+  },
+  "empty_state_desc": {
+    "message": "افتح صفحة ويب تحتوي على فيديو لبدء الاكتشاف، وجرّب المواقع الشائعة"
+  },
+  "empty_state_title": {
+    "message": "لم يتم اكتشاف أي فيديو"
+  },
+  "enabled": {
+    "message": "مفعل"
+  },
+  "exit": {
+    "message": "خروج"
+  },
+  "expand": {
+    "message": "توسيع"
+  },
+  "ext_description": {
+    "message": "نزّل فيديوهات من أي موقع بنقرة واحدة. يدعم HLS وM3U8 وDASH والبث المباشر وMP4 وWebM. يعمل على TikTok وInstagram والمزيد"
+  },
+  "ext_name": {
+    "message": "Nova محمل الفيديو"
+  },
+  "feedback": {
+    "message": "تعليق"
+  },
+  "no_videos": {
+    "message": "لا توجد مقاطع فيديو؟"
+  },
+  "no_video_detected_title": {
+    "message": "لم يُكتشف أي فيديو بعد"
+  },
+  "no_video_detected_desc": {
+    "message": "شغّل الفيديو (تخطَّ الإعلانات أو انتظر حتى تنتهي). إذا لم يُكتشف شيء، انقر «$redetect$». ما زال بلا نتيجة؟ انقر «$feedback$».",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "إعادة الكشف"
+  },
+  "report": {
+    "message": "الإبلاغ عن مشكلة"
+  },
+  "reporting": {
+    "message": "جارٍ الإرسال..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "إغلاق"
+  },
+  "file_access_desc": {
+    "message": "صيغ أكثر وتشغيل أفضل. فقط فعّل «السماح بالدخول إلى عناوين URL للملفات» في إعدادات الإضافة."
+  },
+  "file_access_go_settings": {
+    "message": "الذهاب إلى الإعدادات"
+  },
+  "file_access_title": {
+    "message": "تفعيل Nova Web Player"
+  },
+  "file_access_use_system_player": {
+    "message": "مشغّل النظام"
+  },
+  "file_access_view_downloads": {
+    "message": "عرض جميع مقاطع الفيديو التي تم تنزيلها"
+  },
+  "finish": {
+    "message": "مكتمل"
+  },
+  "if_available": {
+    "message": "(إذا كان متاحًا)"
+  },
+  "language_auto": {
+    "message": "تلقائي (الإعداد الافتراضي للنظام)"
+  },
+  "language_section": {
+    "message": "لغة"
+  },
+  "live_download_tip": {
+    "message": "ما يصل إلى ساعتين لكل بث مباشر"
+  },
+  "max_concurrent_downloads": {
+    "message": "أقصى عدد للتنزيلات المتزامنة"
+  },
+  "min_file_size": {
+    "message": "أقل حجم للملف"
+  },
+  "more": {
+    "message": "أكثر"
+  },
+  "open_folder": {
+    "message": "افتح المجلد"
+  },
+  "or_min_duration": {
+    "message": "أو الحد الأدنى من المدة"
+  },
+  "pause": {
+    "message": "إيقاف مؤقت"
+  },
+  "play": {
+    "message": "العب"
+  },
+  "player_file_access_error": {
+    "message": "لاستخدام Nova Web Player، فعّل «السماح بالدخول إلى عناوين URL للملفات» في إعدادات الإضافة"
+  },
+  "playing_in_cast": {
+    "message": "يتم بث الفيديو إلى $device$.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "جاري المعالجة…"
+  },
+  "quality_1080p": {
+    "message": "1080p (موصى به)"
+  },
+  "quality_720p": {
+    "message": "720p (تحميل أسرع)"
+  },
+  "quality_highest": {
+    "message": "الأعلى (أفضل جودة)"
+  },
+  "resume": {
+    "message": "استئناف"
+  },
+  "retry": {
+    "message": "إعادة المحاولة"
+  },
+  "save": {
+    "message": "احفظ"
+  },
+  "saving": {
+    "message": "جاري الحفظ..."
+  },
+  "searching_videos": {
+    "message": "جارٍ البحث عن مقاطع الفيديو..."
+  },
+  "setting": {
+    "message": "إعداد"
+  },
+  "settings": {
+    "message": "الإعدادات"
+  },
+  "settings_default_player": {
+    "message": "المشغّل الافتراضي"
+  },
+  "settings_default_player_system": {
+    "message": "مشغّل النظام"
+  },
+  "settings_default_player_system_tip": {
+    "message": "افتح باستخدام مشغّل الوسائط الافتراضي لديك"
+  },
+  "settings_default_player_web": {
+    "message": "مشغّل الويب"
+  },
+  "settings_default_player_web_tip": {
+    "message": "افتح باستخدام Nova Web Player"
+  },
+  "settings_playback_shortcuts": {
+    "message": "اختصارات التشغيل"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "إرشادات استخدام الاختصارات"
+  },
+  "shortcut_key_space": {
+    "message": "مسافة"
+  },
+  "shortcut_key_double_click": {
+    "message": "نقر مزدوج"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "نقر مزدوج جانبي"
+  },
+  "shortcut_key_click_center": {
+    "message": "نقر الوسط"
+  },
+  "shortcut_action_play_pause": {
+    "message": "تشغيل / إيقاف مؤقت"
+  },
+  "shortcut_action_seek": {
+    "message": "رجوع / تقديم"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10 ث / −10 ث"
+  },
+  "shortcut_action_volume": {
+    "message": "رفع / خفض الصوت"
+  },
+  "shortcut_action_next_video": {
+    "message": "الفيديو التالي"
+  },
+  "shortcut_action_prev_video": {
+    "message": "الفيديو السابق"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "دخول / خروج من ملء الشاشة"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "البداية / النهاية"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "الانتقال إلى 0%–90%"
+  },
+  "shortcut_action_mute": {
+    "message": "كتم / إلغاء الكتم"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "فتح صورة داخل صورة"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "سرعة التشغيل"
+  },
+  "show_notification_complete": {
+    "message": "عرض إشعار عند اكتمال التنزيل"
+  },
+  "stop": {
+    "message": "توقف"
+  },
+  "tooltip_clear_completed": {
+    "message": "مسح التنزيلات المكتملة"
+  },
+  "tooltip_delete_file": {
+    "message": "حذف الملف"
+  },
+  "tooltip_open_original_page": {
+    "message": "فتح الصفحة الأصلية"
+  },
+  "tooltip_show_in_folder": {
+    "message": "إظهار في المجلد"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "اختبار رفع الترجمة - لا تستخدم"
+  },
+  "unavailable": {
+    "message": "غير متوفر"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "مقيّد بموجب سياسات متجر Chrome الإلكتروني"
+  },
+  "unit_kb": {
+    "message": "كي بي"
+  },
+  "unit_second": {
+    "message": "ثانية"
+  },
+  "version_section": {
+    "message": "الإصدار"
+  },
+  "video_item": {
+    "message": "عنصر الفيديو"
+  },
+  "video_preview": {
+    "message": "معاينة الفيديو"
+  },
+  "video_quality": {
+    "message": "جودة الفيديو"
+  },
+  "websites_not_support": {
+    "message": "لا يمكن معالجة الفيديو بسبب قيود السياسة"
+  },
+  "rate_us": {
+    "message": "قيّمنا"
+  },
+  "rate_us_dismiss": {
+    "message": "إغلاق دعوة التقييم"
+  },
+  "rate_us_downloads_badge": {
+    "message": "+1M تثبيت"
+  },
+  "rate_us_milestone": {
+    "message": "تم تنزيل $count$ مقاطع فيديو!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "إذا كان مفيدًا، فإن تقييمًا بخمس نجوم سيعني الكثير لنا"
+  },
+  "player_decode_error": {
+    "message": "تعذّر على Chrome فك تشفير هذا الملف. قد يظل قابلاً للتشغيل في مشغّل النظام."
+  },
+  "player_show_in_folder": {
+    "message": "إظهار في المجلد"
+  }
+}
