@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "Download-Hinweis"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "Aufgrund von API-Einschränkungen in Firefox für Mobilgeräte tippe bitte auf „Auf Gerät speichern“, sobald der Download 100% erreicht hat, um den Vorgang abzuschließen. Nicht vergessen"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "Bestätigen"
+  },
+  "android_save_guide_title": {
+    "message": "Noch ein Schritt"
+  },
+  "android_save_guide_description": {
+    "message": "Aufgrund von Firefox-Einschränkungen tippe nach jedem abgeschlossenen Download auf „Auf Gerät speichern“"
+  },
+  "android_save_to_device": {
+    "message": "Auf Gerät speichern"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "change_location": {
+    "message": "Ändern"
+  },
+  "clear_completed": {
+    "message": "Abgeschlossene Elemente löschen"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "collapse": {
+    "message": "Zusammenklappen"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "copy_audio_link": {
+    "message": "Link kopieren (nur Audio)"
+  },
+  "copy_link": {
+    "message": "Link kopieren"
+  },
+  "copy_original_link": {
+    "message": "Original-Link kopieren"
+  },
+  "copy_video_link": {
+    "message": "Link kopieren (nur Video)"
+  },
+  "default_location": {
+    "message": "Standard"
+  },
+  "delete": {
+    "message": "Löschen"
+  },
+  "delete_file_desc": {
+    "message": "Diese Datei wird dauerhaft gelöscht und kann nicht wiederhergestellt werden"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "Download-Eintrag entfernen?"
+  },
+  "firefox_android_remove_record": {
+    "message": "Nur dieser Eintrag wird entfernt. Um das Video zu löschen, öffne die Downloads in Firefox."
+  },
+  "remove": {
+    "message": "Entfernen"
+  },
+  "delete_file_title": {
+    "message": "Datei löschen?"
+  },
+  "detection_filter": {
+    "message": "Erkennungsfilter"
+  },
+  "disabled": {
+    "message": "Deaktiviert"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "Wiedergabe nicht verfügbar"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "Aufgrund der Einschränkungen von Firefox für Android öffnen Sie Videos bitte über die Downloads in Firefox"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "OK"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "Aufgrund von Einschränkungen in Firefox für Android tippen Sie nach jedem abgeschlossenen Download auf「Auf Gerät speichern」. Öffnen Sie das gespeicherte Video anschließend unter「Downloads」in Firefox."
+  },
+  "theme_section": {
+    "message": "Design"
+  },
+  "theme_system": {
+    "message": "Systemstandard"
+  },
+  "theme_dark": {
+    "message": "Dunkel"
+  },
+  "theme_light": {
+    "message": "Hell"
+  },
+  "display_video_button": {
+    "message": "Video abspielen"
+  },
+  "download": {
+    "message": "Herunterladen"
+  },
+  "download_audio": {
+    "message": "Audio herunterladen"
+  },
+  "download_complete": {
+    "message": "Herunterladen abgeschlossen"
+  },
+  "download_failed_retry": {
+    "message": "Download fehlgeschlagen. Bitte versuchen Sie es erneut."
+  },
+  "download_failed_progress": {
+    "message": "Download bei $progress$ % fehlgeschlagen",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "Heruntergeladene Clips speichern"
+  },
+  "download_location": {
+    "message": "Download-Speicherort"
+  },
+  "download_subdir_label": {
+    "message": "Unterverzeichnis"
+  },
+  "download_subdir_placeholder": {
+    "message": "Videos/"
+  },
+  "downloads_section": {
+    "message": "Herunterladungen"
+  },
+  "edit_title": {
+    "message": "Titel bearbeiten"
+  },
+  "empty_state_desc": {
+    "message": "Öffne eine Webseite mit Videoinhalten, um die Erkennung zu starten. Probiere beliebte Seiten aus"
+  },
+  "empty_state_title": {
+    "message": "Keine Videos erkannt"
+  },
+  "enabled": {
+    "message": "Aktiviert"
+  },
+  "exit": {
+    "message": "Ausgang"
+  },
+  "expand": {
+    "message": "Erweitern"
+  },
+  "ext_description": {
+    "message": "1-Klick-Videodownload von jeder Webseite. Unterstützt HLS, M3U8, DASH, Livestreams, MP4, WebM. Für TikTok, Instagram & mehr"
+  },
+  "ext_name": {
+    "message": "Nova Video-Downloader"
+  },
+  "feedback": {
+    "message": "Rückmeldung"
+  },
+  "no_videos": {
+    "message": "Keine Videos?"
+  },
+  "no_video_detected_title": {
+    "message": "Noch kein Video erkannt"
+  },
+  "no_video_detected_desc": {
+    "message": "Spielen Sie das Video ab (Werbung überspringen oder zu Ende abwarten). Wird nichts erkannt, klicken Sie auf „$redetect$“. Immer noch kein Ergebnis? Klicken Sie auf „$feedback$“.",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Erneut erkennen"
+  },
+  "report": {
+    "message": "Problem melden"
+  },
+  "reporting": {
+    "message": "Wird gesendet..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "Schließen"
+  },
+  "file_access_desc": {
+    "message": "Mehr Formate, bessere Wiedergabe. Aktiviere einfach „Zugriff auf Datei-URLs zulassen“ in den Erweiterungseinstellungen."
+  },
+  "file_access_go_settings": {
+    "message": "Zu den Einstellungen"
+  },
+  "file_access_title": {
+    "message": "Nova Web-Player aktivieren"
+  },
+  "file_access_use_system_player": {
+    "message": "System-Player verwenden"
+  },
+  "file_access_view_downloads": {
+    "message": "Alle heruntergeladenen Videos ansehen"
+  },
+  "finish": {
+    "message": "Fertig"
+  },
+  "if_available": {
+    "message": "(wenn verfügbar)"
+  },
+  "language_auto": {
+    "message": "Auto (Systemstandard)"
+  },
+  "language_section": {
+    "message": "Sprache"
+  },
+  "live_download_tip": {
+    "message": "Bis zu 2 Stunden pro Live-Stream"
+  },
+  "max_concurrent_downloads": {
+    "message": "Maximale Anzahl gleichzeitiger Downloads"
+  },
+  "min_file_size": {
+    "message": "Minimale Dateigröße"
+  },
+  "more": {
+    "message": "Mehr"
+  },
+  "open_folder": {
+    "message": "Ordner öffnen"
+  },
+  "or_min_duration": {
+    "message": "oder Min-Dauer"
+  },
+  "pause": {
+    "message": "Pausieren"
+  },
+  "play": {
+    "message": "Abspielen"
+  },
+  "player_file_access_error": {
+    "message": "Um den Nova Web Player zu nutzen, aktiviere „Zugriff auf Datei-URLs zulassen“ in den Erweiterungseinstellungen"
+  },
+  "playing_in_cast": {
+    "message": "Das Video wird auf $device$ übertragen.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "Wird verarbeitet…"
+  },
+  "quality_1080p": {
+    "message": "1080p (Empfohlen)"
+  },
+  "quality_720p": {
+    "message": "720p (Schnellerer Download)"
+  },
+  "quality_highest": {
+    "message": "Höchste (Beste Qualität)"
+  },
+  "resume": {
+    "message": "Fortsetzen"
+  },
+  "retry": {
+    "message": "Erneut versuchen"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "saving": {
+    "message": "Wird gespeichert..."
+  },
+  "searching_videos": {
+    "message": "Suche nach Videos..."
+  },
+  "setting": {
+    "message": "Einstellung"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "settings_default_player": {
+    "message": "Standard-Player"
+  },
+  "settings_default_player_system": {
+    "message": "System-Player"
+  },
+  "settings_default_player_system_tip": {
+    "message": "Mit deinem Standard-Medienplayer öffnen"
+  },
+  "settings_default_player_web": {
+    "message": "Web-Player"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Mit Nova Web Player öffnen"
+  },
+  "settings_playback_shortcuts": {
+    "message": "Wiedergabe-Tastenkürzel"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "Anleitung zu Tastenkürzeln"
+  },
+  "shortcut_key_space": {
+    "message": "Leertaste"
+  },
+  "shortcut_key_double_click": {
+    "message": "Doppelklick"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "Seitlicher Doppelklick"
+  },
+  "shortcut_key_click_center": {
+    "message": "Mitte klicken"
+  },
+  "shortcut_action_play_pause": {
+    "message": "Wiedergeben / Pause"
+  },
+  "shortcut_action_seek": {
+    "message": "Zurück / Vor"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10 s / −10 s"
+  },
+  "shortcut_action_volume": {
+    "message": "Lauter / Leiser"
+  },
+  "shortcut_action_next_video": {
+    "message": "Nächstes Video"
+  },
+  "shortcut_action_prev_video": {
+    "message": "Vorheriges Video"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "Vollbild ein / aus"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "Anfang / Ende"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "Zu 0 %–90 % springen"
+  },
+  "shortcut_action_mute": {
+    "message": "Stumm / Ton an"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "Bild-im-Bild öffnen"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "Wiedergabegeschwindigkeit"
+  },
+  "show_notification_complete": {
+    "message": "Benachrichtigung anzeigen, wenn der Download abgeschlossen ist"
+  },
+  "stop": {
+    "message": "Stopp"
+  },
+  "tooltip_clear_completed": {
+    "message": "Abgeschlossene Downloads löschen"
+  },
+  "tooltip_delete_file": {
+    "message": "Datei löschen"
+  },
+  "tooltip_open_original_page": {
+    "message": "Originalseite öffnen"
+  },
+  "tooltip_show_in_folder": {
+    "message": "Im Ordner anzeigen"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web-Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "Übersetzungs-Upload-Test - nicht verwenden"
+  },
+  "unavailable": {
+    "message": "Nicht verfügbar"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Durch Chrome Web Store-Richtlinien eingeschränkt"
+  },
+  "unit_kb": {
+    "message": "KB"
+  },
+  "unit_second": {
+    "message": "Sekunde"
+  },
+  "version_section": {
+    "message": "Version"
+  },
+  "video_item": {
+    "message": "Videoelement"
+  },
+  "video_preview": {
+    "message": "Videovorschau"
+  },
+  "video_quality": {
+    "message": "Videoqualität"
+  },
+  "websites_not_support": {
+    "message": "Video kann aufgrund von Richtlinienbeschränkungen nicht verarbeitet werden"
+  },
+  "rate_us": {
+    "message": "Bewerten"
+  },
+  "rate_us_dismiss": {
+    "message": "Bewertungshinweis schließen"
+  },
+  "rate_us_downloads_badge": {
+    "message": "1M+ Installationen"
+  },
+  "rate_us_milestone": {
+    "message": "$count$ Videos heruntergeladen!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "Wenn es geholfen hat, freuen wir uns über eine 5-Sterne-Bewertung"
+  },
+  "player_decode_error": {
+    "message": "Chrome konnte diese Datei nicht dekodieren. Sie lässt sich möglicherweise im Systemplayer abspielen."
+  },
+  "player_show_in_folder": {
+    "message": "Im Ordner anzeigen"
+  }
+}
