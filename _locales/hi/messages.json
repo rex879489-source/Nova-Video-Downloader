@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "डाउनलोड सूचना"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "मोबाइल के लिए Firefox में API सीमाओं के कारण, डाउनलोड 100% होने पर प्रक्रिया पूरी करने के लिए “डिवाइस पर सहेजें” पर टैप करें। भूलिएगा नहीं"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "पुष्टि करें"
+  },
+  "android_save_guide_title": {
+    "message": "बस एक और कदम"
+  },
+  "android_save_guide_description": {
+    "message": "Firefox की सीमाओं के कारण, हर डाउनलोड पूरा होने के बाद「डिवाइस पर सहेजें」पर टैप करें"
+  },
+  "android_save_to_device": {
+    "message": "डिवाइस पर सहेजें"
+  },
+  "back": {
+    "message": "वापस"
+  },
+  "cancel": {
+    "message": "रद्द करें"
+  },
+  "change_location": {
+    "message": "बदलें"
+  },
+  "clear_completed": {
+    "message": "पूर्ण किए गए को साफ़ करें"
+  },
+  "close": {
+    "message": "बंद करें"
+  },
+  "collapse": {
+    "message": "संक्षिप्त करें"
+  },
+  "copied": {
+    "message": "कॉपी किया गया"
+  },
+  "copy_audio_link": {
+    "message": "लिंक कॉपी करें (केवल ऑडियो)"
+  },
+  "copy_link": {
+    "message": "लिंक कॉपी करें"
+  },
+  "copy_original_link": {
+    "message": "मूल लिंक कॉपी करें"
+  },
+  "copy_video_link": {
+    "message": "लिंक कॉपी करें (केवल वीडियो)"
+  },
+  "default_location": {
+    "message": "डिफ़ॉल्ट"
+  },
+  "delete": {
+    "message": "हटाएं"
+  },
+  "delete_file_desc": {
+    "message": "यह फ़ाइल स्थायी रूप से हटा दी जाएगी और इसे पुनर्प्राप्त नहीं किया जा सकता"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "डाउनलोड रिकॉर्ड हटाएँ?"
+  },
+  "firefox_android_remove_record": {
+    "message": "सिर्फ़ यह रिकॉर्ड हटेगा। वीडियो मिटाने के लिए Firefox में डाउनलोड खोलें।"
+  },
+  "remove": {
+    "message": "हटाएँ"
+  },
+  "delete_file_title": {
+    "message": "फ़ाइल हटाएं?"
+  },
+  "detection_filter": {
+    "message": "डिटेक्शन फ़िल्टर"
+  },
+  "disabled": {
+    "message": "अक्षम"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "प्लेबैक उपलब्ध नहीं है"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "Android के लिए Firefox की सीमाओं के कारण, कृपया Firefox के डाउनलोड से वीडियो खोलें"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "ठीक है"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "Firefox for Android की सीमाओं के कारण, हर डाउनलोड पूरा होने के बाद「डिवाइस पर सहेजें」पर टैप करें। फिर सहेजे गए वीडियो को Firefox के「डाउनलोड」से खोलें।"
+  },
+  "theme_section": {
+    "message": "थीम"
+  },
+  "theme_system": {
+    "message": "सिस्टम"
+  },
+  "theme_dark": {
+    "message": "डार्क"
+  },
+  "theme_light": {
+    "message": "लाइट"
+  },
+  "display_video_button": {
+    "message": "वीडियो प्रदर्शित करें"
+  },
+  "download": {
+    "message": "डाउनलोड"
+  },
+  "download_audio": {
+    "message": "ऑडियो डाउनलोड करें"
+  },
+  "download_complete": {
+    "message": "डाउनलोड पूरा हुआ"
+  },
+  "download_failed_retry": {
+    "message": "डाउनलोड विफल रहा। कृपया फिर से प्रयास करें"
+  },
+  "download_failed_progress": {
+    "message": "डाउनलोड विफल रहा। $progress$% डाउनलोड हुआ",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "डाउनलोड किए गए क्लिप सहेजें"
+  },
+  "download_location": {
+    "message": "डाउनलोड स्थान"
+  },
+  "download_subdir_label": {
+    "message": "उपनिर्देशिका"
+  },
+  "download_subdir_placeholder": {
+    "message": "वीडियो/"
+  },
+  "downloads_section": {
+    "message": "डाउनलोड"
+  },
+  "edit_title": {
+    "message": "शीर्षक संपादित करें"
+  },
+  "empty_state_desc": {
+    "message": "पहचान शुरू करने के लिए वीडियो वाला कोई वेबपेज खोलें, लोकप्रिय साइट आज़माएँ"
+  },
+  "empty_state_title": {
+    "message": "कोई वीडियो नहीं मिला"
+  },
+  "enabled": {
+    "message": "सक्षम"
+  },
+  "exit": {
+    "message": "बाहर निकलें"
+  },
+  "expand": {
+    "message": "विस्तार करें"
+  },
+  "ext_description": {
+    "message": "किसी भी साइट से एक क्लिक में वीडियो डाउनलोड करें। HLS (M3U8), DASH, लाइव स्ट्रीम, MP4, WebM समर्थित। TikTok, Instagram और बहुत कुछ"
+  },
+  "ext_name": {
+    "message": "Nova वीडियो डाउनलोडर"
+  },
+  "feedback": {
+    "message": "प्रतिक्रिया"
+  },
+  "no_videos": {
+    "message": "कोई वीडियो नहीं?"
+  },
+  "no_video_detected_title": {
+    "message": "अभी कोई वीडियो नहीं मिला"
+  },
+  "no_video_detected_desc": {
+    "message": "वीडियो चलाएँ (विज्ञापन हों तो स्किप करें या खत्म होने तक प्रतीक्षा करें)। कुछ न मिले तो «$redetect$» पर क्लिक करें। फिर भी परिणाम न आए? «$feedback$» पर क्लिक करें।",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "फिर से पहचानें"
+  },
+  "report": {
+    "message": "समस्या रिपोर्ट करें"
+  },
+  "reporting": {
+    "message": "भेजा जा रहा है..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "बंद करें"
+  },
+  "file_access_desc": {
+    "message": "अधिक फ़ॉर्मेट, बेहतर प्लेबैक। बस एक्सटेंशन सेटिंग्स में \"फ़ाइल के यूआरएल तक एक्सेस दें\" चालू करें।"
+  },
+  "file_access_go_settings": {
+    "message": "सेटिंग्स पर जाएं"
+  },
+  "file_access_title": {
+    "message": "Nova Web Player सक्षम करें"
+  },
+  "file_access_use_system_player": {
+    "message": "सिस्टम प्लेयर का उपयोग करें"
+  },
+  "file_access_view_downloads": {
+    "message": "सभी डाउनलोड किए गए वीडियो देखें"
+  },
+  "finish": {
+    "message": "पूर्ण"
+  },
+  "if_available": {
+    "message": "(यदि उपलब्ध हो)"
+  },
+  "language_auto": {
+    "message": "ऑटो (सिस्टम डिफ़ॉल्ट)"
+  },
+  "language_section": {
+    "message": "भाषा"
+  },
+  "live_download_tip": {
+    "message": "प्रति लाइव स्ट्रीम 2 घंटे तक"
+  },
+  "max_concurrent_downloads": {
+    "message": "अधिकतम समवर्ती डाउनलोड"
+  },
+  "min_file_size": {
+    "message": "न्यूनतम फ़ाइल आकार"
+  },
+  "more": {
+    "message": "अधिक"
+  },
+  "open_folder": {
+    "message": "फ़ोल्डर खोलें"
+  },
+  "or_min_duration": {
+    "message": "या न्यूनतम अवधि"
+  },
+  "pause": {
+    "message": "रोकें"
+  },
+  "play": {
+    "message": "चलाएं"
+  },
+  "player_file_access_error": {
+    "message": "Nova Web Player का उपयोग करने के लिए, एक्सटेंशन सेटिंग्स में \"फ़ाइल के यूआरएल तक एक्सेस दें\" सक्षम करें"
+  },
+  "playing_in_cast": {
+    "message": "वीडियो $device$ पर कास्ट हो रहा है।",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "प्रसंस्करण चल रहा है…"
+  },
+  "quality_1080p": {
+    "message": "1080p (अनुशंसित)"
+  },
+  "quality_720p": {
+    "message": "720p (तेज़ डाउनलोड)"
+  },
+  "quality_highest": {
+    "message": "सबसे अच्छा (सर्वोत्तम गुणवत्ता)"
+  },
+  "resume": {
+    "message": "फिर से शुरू करें"
+  },
+  "retry": {
+    "message": "पुनः प्रयास करें"
+  },
+  "save": {
+    "message": "सहेजें"
+  },
+  "saving": {
+    "message": "सहेज रहा हूँ..."
+  },
+  "searching_videos": {
+    "message": "वीडियो खोज रहा है..."
+  },
+  "setting": {
+    "message": "सेटिंग"
+  },
+  "settings": {
+    "message": "सेटिंग्स"
+  },
+  "settings_default_player": {
+    "message": "डिफ़ॉल्ट प्लेयर"
+  },
+  "settings_default_player_system": {
+    "message": "सिस्टम प्लेयर"
+  },
+  "settings_default_player_system_tip": {
+    "message": "अपने डिफ़ॉल्ट मीडिया प्लेयर से खोलें"
+  },
+  "settings_default_player_web": {
+    "message": "वेब प्लेयर"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Nova Web Player से खोलें"
+  },
+  "settings_playback_shortcuts": {
+    "message": "प्लेबैक शॉर्टकट"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "शॉर्टकट उपयोग निर्देश"
+  },
+  "shortcut_key_space": {
+    "message": "स्पेस"
+  },
+  "shortcut_key_double_click": {
+    "message": "डबल-क्लिक"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "साइड डबल-क्लिक"
+  },
+  "shortcut_key_click_center": {
+    "message": "केंद्र पर क्लिक"
+  },
+  "shortcut_action_play_pause": {
+    "message": "चलाएँ / रोकें"
+  },
+  "shortcut_action_seek": {
+    "message": "पीछे / आगे"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10से / −10से"
+  },
+  "shortcut_action_volume": {
+    "message": "आवाज़ बढ़ाएँ / घटाएँ"
+  },
+  "shortcut_action_next_video": {
+    "message": "अगला वीडियो"
+  },
+  "shortcut_action_prev_video": {
+    "message": "पिछला वीडियो"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "फ़ुलस्क्रीन चालू / बंद"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "शुरुआत / अंत"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "0%–90% पर जाएँ"
+  },
+  "shortcut_action_mute": {
+    "message": "म्यूट / अनम्यूट"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "पिक्चर-इन-पिक्चर खोलें"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "प्लेबैक गति"
+  },
+  "show_notification_complete": {
+    "message": "डाउनलोड पूरा होने पर सूचना दिखाएं"
+  },
+  "stop": {
+    "message": "रोकें"
+  },
+  "tooltip_clear_completed": {
+    "message": "पूर्ण किए गए डाउनलोड साफ़ करें"
+  },
+  "tooltip_delete_file": {
+    "message": "फ़ाइल हटाएं"
+  },
+  "tooltip_open_original_page": {
+    "message": "मूल पृष्ठ खोलें"
+  },
+  "tooltip_show_in_folder": {
+    "message": "फ़ोल्डर में दिखाएं"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "अनुवाद अपलोड परीक्षण - उपयोग न करें"
+  },
+  "unavailable": {
+    "message": "उपलब्ध नहीं"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Chrome वेब स्टोर नीतियों द्वारा प्रतिबंधित"
+  },
+  "unit_kb": {
+    "message": "केबी"
+  },
+  "unit_second": {
+    "message": "सेकंड"
+  },
+  "version_section": {
+    "message": "संस्करण"
+  },
+  "video_item": {
+    "message": "वीडियो आइटम"
+  },
+  "video_preview": {
+    "message": "वीडियो पूर्वावलोकन"
+  },
+  "video_quality": {
+    "message": "वीडियो गुणवत्ता"
+  },
+  "websites_not_support": {
+    "message": "वीडियो को नीति प्रतिबंधों के कारण संसाधित नहीं किया जा सकता"
+  },
+  "rate_us": {
+    "message": "हमें रेट करें"
+  },
+  "rate_us_dismiss": {
+    "message": "रेटिंग आमंत्रण बंद करें"
+  },
+  "rate_us_downloads_badge": {
+    "message": "10 लाख+ इंस्टॉल"
+  },
+  "rate_us_milestone": {
+    "message": "$count$ वीडियो डाउनलोड हो गए!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "अगर मददगार रहा हो, तो 5-स्टार रिव्यू हमारे लिए बहुत मायने रखता है"
+  },
+  "player_decode_error": {
+    "message": "Chrome इस फ़ाइल को डिकोड नहीं कर सका। सिस्टम प्लेयर में यह चल सकता है।"
+  },
+  "player_show_in_folder": {
+    "message": "फ़ोल्डर में दिखाएँ"
+  }
+}
