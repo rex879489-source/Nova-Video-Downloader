@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "ダウンロードのお知らせ"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "モバイル版 Firefox の API 制限により、ダウンロードが 100% になったら「端末に保存」をタップして完了してください。お忘れなく"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "確認"
+  },
+  "android_save_guide_title": {
+    "message": "あと一歩"
+  },
+  "android_save_guide_description": {
+    "message": "Firefox の制限により、ダウンロードが完了するたびに「端末に保存」をタップしてください"
+  },
+  "android_save_to_device": {
+    "message": "端末に保存"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "change_location": {
+    "message": "変更"
+  },
+  "clear_completed": {
+    "message": "完了しました"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "collapse": {
+    "message": "折りたたむ"
+  },
+  "copied": {
+    "message": "コピーしました"
+  },
+  "copy_audio_link": {
+    "message": "リンクをコピー（音声のみ）"
+  },
+  "copy_link": {
+    "message": "リンクをコピー"
+  },
+  "copy_original_link": {
+    "message": "元ページのリンクをコピー"
+  },
+  "copy_video_link": {
+    "message": "リンクをコピー（動画のみ）"
+  },
+  "default_location": {
+    "message": "デフォルト"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "delete_file_desc": {
+    "message": "このファイルは完全に削除され、復元できません"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "ダウンロード履歴から削除しますか？"
+  },
+  "firefox_android_remove_record": {
+    "message": "この履歴だけが削除されます。動画を削除するには、Firefox の「ダウンロード」を開いてください。"
+  },
+  "remove": {
+    "message": "削除"
+  },
+  "delete_file_title": {
+    "message": "ファイルを削除しますか？"
+  },
+  "detection_filter": {
+    "message": "検出フィルター"
+  },
+  "disabled": {
+    "message": "無効"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "再生できません"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "Android 版 Firefox の制限により、動画は Firefox の「ダウンロード」から開いてください"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "OK"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "Firefox for Android の制限により、ダウンロードが完了するたびに「端末に保存」をタップしてください。その後、Firefox の「ダウンロード」から保存した動画を開いてください。"
+  },
+  "theme_section": {
+    "message": "テーマ"
+  },
+  "theme_system": {
+    "message": "システム"
+  },
+  "theme_dark": {
+    "message": "ダーク"
+  },
+  "theme_light": {
+    "message": "ライト"
+  },
+  "display_video_button": {
+    "message": "ビデオ表示ボタン"
+  },
+  "download": {
+    "message": "ダウンロード"
+  },
+  "download_audio": {
+    "message": "音声をダウンロード"
+  },
+  "download_complete": {
+    "message": "ダウンロードが完了しました"
+  },
+  "download_failed_retry": {
+    "message": "ダウンロードに失敗しました。もう一度お試しください"
+  },
+  "download_failed_progress": {
+    "message": "ダウンロードは$progress$%で失敗しました",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "ダウンロードしたクリップを保存"
+  },
+  "download_location": {
+    "message": "ダウンロード場所"
+  },
+  "download_subdir_label": {
+    "message": "サブディレクトリ"
+  },
+  "download_subdir_placeholder": {
+    "message": "ビデオ/"
+  },
+  "downloads_section": {
+    "message": "ダウンロード"
+  },
+  "edit_title": {
+    "message": "タイトルの編集"
+  },
+  "empty_state_desc": {
+    "message": "動画のあるウェブページを開くと検出を開始します。人気のサイトを試してみましょう"
+  },
+  "empty_state_title": {
+    "message": "動画が見つかりません"
+  },
+  "enabled": {
+    "message": "有効"
+  },
+  "exit": {
+    "message": "退出"
+  },
+  "expand": {
+    "message": "展開"
+  },
+  "ext_description": {
+    "message": "あらゆるサイトの動画をワンクリックでダウンロード。HLS/M3U8/DASH/ライブ配信/MP4/WebM対応。TikTok・Instagramなど"
+  },
+  "ext_name": {
+    "message": "Nova ビデオダウンローダー"
+  },
+  "feedback": {
+    "message": "フィードバック"
+  },
+  "no_videos": {
+    "message": "動画がありませんか？"
+  },
+  "no_video_detected_title": {
+    "message": "まだ動画が検出されていません"
+  },
+  "no_video_detected_desc": {
+    "message": "動画を再生してください（広告があればスキップするか、終了まで待ってください）。検出されない場合は「$redetect$」をクリックしてください。それでも結果がない場合は「$feedback$」をクリックしてください。",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "再検出"
+  },
+  "report": {
+    "message": "問題を報告"
+  },
+  "reporting": {
+    "message": "送信中..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "閉じる"
+  },
+  "file_access_desc": {
+    "message": "より多くの形式、より快適な再生。拡張機能の設定で「ファイルの URL へのアクセスを許可する」を有効にするだけです。"
+  },
+  "file_access_go_settings": {
+    "message": "設定を開く"
+  },
+  "file_access_title": {
+    "message": "Nova Web Player を有効にする"
+  },
+  "file_access_use_system_player": {
+    "message": "システムプレーヤーを使用"
+  },
+  "file_access_view_downloads": {
+    "message": "ダウンロードした動画をすべて表示"
+  },
+  "finish": {
+    "message": "完了"
+  },
+  "if_available": {
+    "message": "(利用可能な場合)"
+  },
+  "language_auto": {
+    "message": "自動（システムデフォルト）"
+  },
+  "language_section": {
+    "message": "言語"
+  },
+  "live_download_tip": {
+    "message": "ライブ配信1回あたり最大2時間"
+  },
+  "max_concurrent_downloads": {
+    "message": "最大同時ダウンロード数"
+  },
+  "min_file_size": {
+    "message": "最小ファイルサイズ"
+  },
+  "more": {
+    "message": "もっと"
+  },
+  "open_folder": {
+    "message": "フォルダを開く"
+  },
+  "or_min_duration": {
+    "message": "または最小期間"
+  },
+  "pause": {
+    "message": "一時停止"
+  },
+  "play": {
+    "message": "再生"
+  },
+  "player_file_access_error": {
+    "message": "Nova Web Player を使うには、拡張機能の設定で「ファイルの URL へのアクセスを許可する」を有効にしてください"
+  },
+  "playing_in_cast": {
+    "message": "$device$に動画をキャストしています。",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "処理中…"
+  },
+  "quality_1080p": {
+    "message": "1080p（推奨）"
+  },
+  "quality_720p": {
+    "message": "720p（ダウンロード速度が速い）"
+  },
+  "quality_highest": {
+    "message": "最高品質"
+  },
+  "resume": {
+    "message": "再開"
+  },
+  "retry": {
+    "message": "再試行"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saving": {
+    "message": "保存中..."
+  },
+  "searching_videos": {
+    "message": "動画を検索中..."
+  },
+  "setting": {
+    "message": "設定"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "settings_default_player": {
+    "message": "デフォルトのプレーヤー"
+  },
+  "settings_default_player_system": {
+    "message": "システムプレーヤー"
+  },
+  "settings_default_player_system_tip": {
+    "message": "デフォルトのメディアプレーヤーで開く"
+  },
+  "settings_default_player_web": {
+    "message": "Web プレーヤー"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Nova Web Player で開く"
+  },
+  "settings_playback_shortcuts": {
+    "message": "再生ショートカット"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "ショートカットの使い方"
+  },
+  "shortcut_key_space": {
+    "message": "スペース"
+  },
+  "shortcut_key_double_click": {
+    "message": "ダブルクリック"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "左右ダブルクリック"
+  },
+  "shortcut_key_click_center": {
+    "message": "中央をクリック"
+  },
+  "shortcut_action_play_pause": {
+    "message": "再生 / 一時停止"
+  },
+  "shortcut_action_seek": {
+    "message": "巻き戻し / 早送り"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10秒 / −10秒"
+  },
+  "shortcut_action_volume": {
+    "message": "音量アップ / ダウン"
+  },
+  "shortcut_action_next_video": {
+    "message": "次の動画"
+  },
+  "shortcut_action_prev_video": {
+    "message": "前の動画"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "フルスクリーン切替"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "先頭 / 末尾"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "0%–90% に移動"
+  },
+  "shortcut_action_mute": {
+    "message": "ミュート切替"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "ピクチャーインピクチャーを開く"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "再生速度"
+  },
+  "show_notification_complete": {
+    "message": "ダウンロードが完了したときに通知を表示する"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "tooltip_clear_completed": {
+    "message": "完了したダウンロードをクリア"
+  },
+  "tooltip_delete_file": {
+    "message": "ファイルを削除"
+  },
+  "tooltip_open_original_page": {
+    "message": "元のページを開く"
+  },
+  "tooltip_show_in_folder": {
+    "message": "フォルダ内に表示"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "翻訳アップロードテスト - 使用しないでください"
+  },
+  "unavailable": {
+    "message": "利用できません"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Chrome ウェブストアのポリシーにより制限されています"
+  },
+  "unit_kb": {
+    "message": "KB"
+  },
+  "unit_second": {
+    "message": "秒"
+  },
+  "version_section": {
+    "message": "バージョン"
+  },
+  "video_item": {
+    "message": "ビデオ項目"
+  },
+  "video_preview": {
+    "message": "ビデオプレビュー"
+  },
+  "video_quality": {
+    "message": "ビデオ品質"
+  },
+  "websites_not_support": {
+    "message": "ポリシー制限により、ビデオを処理できません"
+  },
+  "rate_us": {
+    "message": "評価する"
+  },
+  "rate_us_dismiss": {
+    "message": "評価案内を閉じる"
+  },
+  "rate_us_downloads_badge": {
+    "message": "100万+ インストール"
+  },
+  "rate_us_milestone": {
+    "message": "動画を $count$ 本ダウンロードしました！",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "役に立ったら、5つ星のレビューをいただけると嬉しいです"
+  },
+  "player_decode_error": {
+    "message": "Chrome はこのファイルをデコードできませんでした。システムプレーヤーでは再生できる場合があります。"
+  },
+  "player_show_in_folder": {
+    "message": "フォルダ内に表示"
+  }
+}
