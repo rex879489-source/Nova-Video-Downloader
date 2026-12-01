@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "اطلاعیه دانلود"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "به‌دلیل محدودیت‌های API در Firefox موبایل، وقتی دانلود به 100% رسید، برای تکمیل فرایند روی «ذخیره در دستگاه» بزنید. فراموش نکنید"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "تأیید"
+  },
+  "android_save_guide_title": {
+    "message": "یک گام دیگر"
+  },
+  "android_save_guide_description": {
+    "message": "به‌دلیل محدودیت‌های Firefox، پس از پایان هر دانلود روی «ذخیره در دستگاه» بزنید"
+  },
+  "android_save_to_device": {
+    "message": "ذخیره در دستگاه"
+  },
+  "back": {
+    "message": "بازگشت"
+  },
+  "cancel": {
+    "message": "لغو"
+  },
+  "change_location": {
+    "message": "تغییر"
+  },
+  "clear_completed": {
+    "message": "تکمیل شد"
+  },
+  "close": {
+    "message": "بستن"
+  },
+  "collapse": {
+    "message": "بستن"
+  },
+  "copied": {
+    "message": "کپی شد"
+  },
+  "copy_audio_link": {
+    "message": "کپی کردن لینک (فقط صوت)"
+  },
+  "copy_link": {
+    "message": "کپی کردن لینک"
+  },
+  "copy_original_link": {
+    "message": "کپی لینک اصلی"
+  },
+  "copy_video_link": {
+    "message": "کپی کردن لینک (فقط ویدیو)"
+  },
+  "default_location": {
+    "message": "پیش‌فرض"
+  },
+  "delete": {
+    "message": "حذف"
+  },
+  "delete_file_desc": {
+    "message": "این فایل برای همیشه حذف می‌شود و قابل بازیابی نیست"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "سابقهٔ بارگیری برداشته شود؟"
+  },
+  "firefox_android_remove_record": {
+    "message": "فقط این سابقه برداشته می‌شود. برای حذف ویدیو، بخش «بارگیری‌ها» را در Firefox باز کنید."
+  },
+  "remove": {
+    "message": "برداشتن"
+  },
+  "delete_file_title": {
+    "message": "حذف فایل؟"
+  },
+  "detection_filter": {
+    "message": "فیلتر تشخیص"
+  },
+  "disabled": {
+    "message": "غیرفعال شد"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "پخش در دسترس نیست"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "به‌دلیل محدودیت‌های Firefox برای Android، لطفاً ویدیوها را از بخش «بارگیری‌ها» در Firefox باز کنید"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "تأیید"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "به‌دلیل محدودیت‌های Firefox برای Android، پس از تکمیل هر دانلود روی「ذخیره در دستگاه」بزنید. سپس ویدیوی ذخیره‌شده را از بخش「بارگیری‌ها」در Firefox باز کنید."
+  },
+  "theme_section": {
+    "message": "پوسته"
+  },
+  "theme_system": {
+    "message": "سیستم"
+  },
+  "theme_dark": {
+    "message": "تیره"
+  },
+  "theme_light": {
+    "message": "روشن"
+  },
+  "display_video_button": {
+    "message": "نمایش دکمه ویدیو"
+  },
+  "download": {
+    "message": "دانلود"
+  },
+  "download_audio": {
+    "message": "دانلود صدا"
+  },
+  "download_complete": {
+    "message": "دانلود کامل شد"
+  },
+  "download_failed_retry": {
+    "message": "دانلود با شکست مواجه شد. لطفاً دوباره امتحان کنید"
+  },
+  "download_failed_progress": {
+    "message": "دانلود با شکست مواجه شد. $progress$% دانلود شد",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "ذخیره کلیپ‌های دانلودشده"
+  },
+  "download_location": {
+    "message": "محل دانلود"
+  },
+  "download_subdir_label": {
+    "message": "زیرپوشه"
+  },
+  "download_subdir_placeholder": {
+    "message": "ویدیوها/"
+  },
+  "downloads_section": {
+    "message": "دانلودها"
+  },
+  "edit_title": {
+    "message": "ویرایش عنوان"
+  },
+  "empty_state_desc": {
+    "message": "برای شروع شناسایی، صفحه‌ای با محتوای ویدیویی باز کنید. سایت‌های محبوب را امتحان کنید"
+  },
+  "empty_state_title": {
+    "message": "هیچ ویدیویی شناسایی نشد"
+  },
+  "enabled": {
+    "message": "فعال شد"
+  },
+  "exit": {
+    "message": "خروج"
+  },
+  "expand": {
+    "message": "گسترش"
+  },
+  "ext_description": {
+    "message": "دانلود ویدیو با یک کلیک از هر وب‌سایتی. پشتیبانی از HLS، M3U8، DASH، پخش زنده، MP4 و WebM. کار با TikTok، Instagram و بیشتر"
+  },
+  "ext_name": {
+    "message": "دانلودر ویدیوی Nova"
+  },
+  "feedback": {
+    "message": "بازخورد"
+  },
+  "no_videos": {
+    "message": "ویدیویی نیست؟"
+  },
+  "no_video_detected_title": {
+    "message": "هنوز ویدیویی شناسایی نشده"
+  },
+  "no_video_detected_desc": {
+    "message": "ویدیو را پخش کنید (تبلیغات را رد کنید یا تا پایان صبر کنید). اگر چیزی شناسایی نشد، روی «$redetect$» کلیک کنید. هنوز نتیجه‌ای نیست؟ روی «$feedback$» کلیک کنید.",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "شناسایی دوباره"
+  },
+  "report": {
+    "message": "گزارش مشکل"
+  },
+  "reporting": {
+    "message": "در حال ارسال..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "بستن"
+  },
+  "file_access_desc": {
+    "message": "فرمت‌های بیشتر، پخش بهتر. کافی است «اجازهٔ دسترسی به نشانی‌های وب فایل» را در تنظیمات افزونه فعال کنید."
+  },
+  "file_access_go_settings": {
+    "message": "رفتن به تنظیمات"
+  },
+  "file_access_title": {
+    "message": "فعال‌سازی Nova Web Player"
+  },
+  "file_access_use_system_player": {
+    "message": "پخش‌کننده سیستم"
+  },
+  "file_access_view_downloads": {
+    "message": "مشاهده همه ویدیوهای دانلودشده"
+  },
+  "finish": {
+    "message": "تمام"
+  },
+  "if_available": {
+    "message": "(در صورت موجود بودن)"
+  },
+  "language_auto": {
+    "message": "خودکار (پیش‌فرض سیستم)"
+  },
+  "language_section": {
+    "message": "زبان"
+  },
+  "live_download_tip": {
+    "message": "تا 2 ساعت در هر پخش زنده"
+  },
+  "max_concurrent_downloads": {
+    "message": "حداکثر تعداد دانلودهای همزمان"
+  },
+  "min_file_size": {
+    "message": "حداقل اندازه فایل"
+  },
+  "more": {
+    "message": "بیشتر"
+  },
+  "open_folder": {
+    "message": "باز کردن پوشه"
+  },
+  "or_min_duration": {
+    "message": "یا حداقل مدت زمان"
+  },
+  "pause": {
+    "message": "مکث"
+  },
+  "play": {
+    "message": "پخش"
+  },
+  "player_file_access_error": {
+    "message": "برای استفاده از Nova Web Player، «اجازهٔ دسترسی به نشانی‌های وب فایل» را در تنظیمات افزونه فعال کنید"
+  },
+  "playing_in_cast": {
+    "message": "ویدئو در حال پخش به $device$ است.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "در حال پردازش…"
+  },
+  "quality_1080p": {
+    "message": "۱۰۸۰ پیکسل (توصیه می‌شود)"
+  },
+  "quality_720p": {
+    "message": "۷۲۰p (دانلود سریع‌تر)"
+  },
+  "quality_highest": {
+    "message": "بالاترین (بهترین کیفیت)"
+  },
+  "resume": {
+    "message": "ادامه"
+  },
+  "retry": {
+    "message": "تلاش مجدد"
+  },
+  "save": {
+    "message": "ذخیره"
+  },
+  "saving": {
+    "message": "در حال ذخیره..."
+  },
+  "searching_videos": {
+    "message": "در حال جستجوی ویدیوها..."
+  },
+  "setting": {
+    "message": "تنظیمات"
+  },
+  "settings": {
+    "message": "تنظیمات"
+  },
+  "settings_default_player": {
+    "message": "پخش‌کننده پیش‌فرض"
+  },
+  "settings_default_player_system": {
+    "message": "پخش‌کننده سیستم"
+  },
+  "settings_default_player_system_tip": {
+    "message": "با پخش‌کننده رسانه پیش‌فرض خود باز کنید"
+  },
+  "settings_default_player_web": {
+    "message": "پخش‌کننده وب"
+  },
+  "settings_default_player_web_tip": {
+    "message": "با Nova Web Player باز کنید"
+  },
+  "settings_playback_shortcuts": {
+    "message": "میانبرهای پخش"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "راهنمای استفاده از میانبرها"
+  },
+  "shortcut_key_space": {
+    "message": "فاصله"
+  },
+  "shortcut_key_double_click": {
+    "message": "دو بار کلیک"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "دوبار کلیک کناری"
+  },
+  "shortcut_key_click_center": {
+    "message": "کلیک وسط"
+  },
+  "shortcut_action_play_pause": {
+    "message": "پخش / مکث"
+  },
+  "shortcut_action_seek": {
+    "message": "عقب / جلو"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+۱۰ث / −۱۰ث"
+  },
+  "shortcut_action_volume": {
+    "message": "بلندتر / آهسته‌تر"
+  },
+  "shortcut_action_next_video": {
+    "message": "ویدیوی بعدی"
+  },
+  "shortcut_action_prev_video": {
+    "message": "ویدیوی قبلی"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "ورود / خروج از تمام‌صفحه"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "آغاز / پایان"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "پرش به ۰٪–۹۰٪"
+  },
+  "shortcut_action_mute": {
+    "message": "بی‌صدا / باصدا"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "باز کردن تصویر در تصویر"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "سرعت پخش"
+  },
+  "show_notification_complete": {
+    "message": "هنگامی که دانلود کامل شد، اعلان را نشان دهید"
+  },
+  "stop": {
+    "message": "توقف"
+  },
+  "tooltip_clear_completed": {
+    "message": "پاک کردن دانلودهای تکمیل‌شده"
+  },
+  "tooltip_delete_file": {
+    "message": "حذف فایل"
+  },
+  "tooltip_open_original_page": {
+    "message": "باز کردن صفحه اصلی"
+  },
+  "tooltip_show_in_folder": {
+    "message": "نمایش در پوشه"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "تست بارگذاری ترجمه - استفاده نکنید"
+  },
+  "unavailable": {
+    "message": "در دسترس نیست"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "محدود شده بر اساس سیاست‌های فروشگاه وب Chrome"
+  },
+  "unit_kb": {
+    "message": "کی‌بی"
+  },
+  "unit_second": {
+    "message": "ثانیه"
+  },
+  "version_section": {
+    "message": "نسخه"
+  },
+  "video_item": {
+    "message": "آیتم ویدیویی"
+  },
+  "video_preview": {
+    "message": "پیش‌نمایش ویدیو"
+  },
+  "video_quality": {
+    "message": "کیفیت ویدیو"
+  },
+  "websites_not_support": {
+    "message": "ویدئو به دلیل محدودیت‌های سیاستی قابل پردازش نیست"
+  },
+  "rate_us": {
+    "message": "به ما امتیاز دهید"
+  },
+  "rate_us_dismiss": {
+    "message": "بستن دعوت امتیازدهی"
+  },
+  "rate_us_downloads_badge": {
+    "message": "+۱ میلیون نصب"
+  },
+  "rate_us_milestone": {
+    "message": "$count$ ویدیو دانلود شد!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "اگر مفید بوده، یک امتیاز ۵ ستاره برای ما خیلی ارزشمند است"
+  },
+  "player_decode_error": {
+    "message": "کروم نتوانست این فایل را رمزگشایی کند. ممکن است در پخش‌کننده سیستم همچنان پخش شود."
+  },
+  "player_show_in_folder": {
+    "message": "نمایش در پوشه"
+  }
+}
