@@ -1,0 +1,1 @@
+import{i as r,R as i}from"./C7uT1n1-.js";function n(){window.addEventListener("message",e=>{if(e.source===window&&!(e.origin&&e.origin!==window.location.origin)&&r(e.data))try{if(typeof chrome>"u"||!chrome.runtime?.sendMessage)return;chrome.runtime.sendMessage({msg:i},()=>{chrome.runtime.lastError})}catch{}})}export{n as installCloseTabFromPageMessage};
