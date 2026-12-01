@@ -1,0 +1,1 @@
+window.onoriginPostMessage = window.postMessage;
