@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "İndirme Bildirimi"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "Mobil Firefox’taki API sınırlamaları nedeniyle, indirme %100’e ulaştığında işlemi tamamlamak için “Cihaza kaydet”e dokunun. Unutmayın"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "Onayla"
+  },
+  "android_save_guide_title": {
+    "message": "Bir adım daha"
+  },
+  "android_save_guide_description": {
+    "message": "Firefox kısıtlamaları nedeniyle her indirme tamamlandığında「Cihaza kaydet」e dokunun"
+  },
+  "android_save_to_device": {
+    "message": "Cihaza kaydet"
+  },
+  "back": {
+    "message": "Geri"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "change_location": {
+    "message": "Değiştir"
+  },
+  "clear_completed": {
+    "message": "Tamamlananlar temizlendi"
+  },
+  "close": {
+    "message": "Kapat"
+  },
+  "collapse": {
+    "message": "Daralt"
+  },
+  "copied": {
+    "message": "Kopyalandı"
+  },
+  "copy_audio_link": {
+    "message": "Bağlantıyı Kopyala (yalnızca ses)"
+  },
+  "copy_link": {
+    "message": "Bağlantıyı Kopyala"
+  },
+  "copy_original_link": {
+    "message": "Orijinal bağlantıyı kopyala"
+  },
+  "copy_video_link": {
+    "message": "Bağlantıyı Kopyala (yalnızca video)"
+  },
+  "default_location": {
+    "message": "Varsayılan"
+  },
+  "delete": {
+    "message": "Sil"
+  },
+  "delete_file_desc": {
+    "message": "Bu dosya kalıcı olarak silinecek ve kurtarılamayacak"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "İndirme kaydı kaldırılsın mı?"
+  },
+  "firefox_android_remove_record": {
+    "message": "Yalnızca bu kayıt kaldırılacak. Videoyu silmek için Firefox’ta İndirilenler’i açın."
+  },
+  "remove": {
+    "message": "Kaldır"
+  },
+  "delete_file_title": {
+    "message": "Dosya silinsin mi?"
+  },
+  "detection_filter": {
+    "message": "Algılama Filtresi"
+  },
+  "disabled": {
+    "message": "Devre dışı"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "Oynatma Kullanılamıyor"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "Android için Firefox'un kısıtlamaları nedeniyle lütfen videoları Firefox'un İndirilenler bölümünden açın"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "Tamam"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "Firefox for Android kısıtlamaları nedeniyle her indirme tamamlandığında「Cihaza kaydet」düğmesine dokunun. Ardından kaydedilen videoyu Firefox'un「İndirilenler」bölümünden açın."
+  },
+  "theme_section": {
+    "message": "Tema"
+  },
+  "theme_system": {
+    "message": "Sistem"
+  },
+  "theme_dark": {
+    "message": "Koyu"
+  },
+  "theme_light": {
+    "message": "Açık"
+  },
+  "display_video_button": {
+    "message": "Videoyu Göster Butonu"
+  },
+  "download": {
+    "message": "İndir"
+  },
+  "download_audio": {
+    "message": "Sesi İndir"
+  },
+  "download_complete": {
+    "message": "İndirme tamamlandı"
+  },
+  "download_failed_retry": {
+    "message": "İndirme başarısız oldu. Lütfen tekrar deneyin"
+  },
+  "download_failed_progress": {
+    "message": "İndirme başarısız oldu. %$progress$ indirildi",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "İndirilen klipleri kaydet"
+  },
+  "download_location": {
+    "message": "İndirme Konumu"
+  },
+  "download_subdir_label": {
+    "message": "Alt dizin"
+  },
+  "download_subdir_placeholder": {
+    "message": "Videolar/"
+  },
+  "downloads_section": {
+    "message": "İndirmeler"
+  },
+  "edit_title": {
+    "message": "Başlığı düzenle"
+  },
+  "empty_state_desc": {
+    "message": "Algılamayı başlatmak için video içeren bir web sayfası açın, popüler siteleri deneyin"
+  },
+  "empty_state_title": {
+    "message": "Video algılanmadı"
+  },
+  "enabled": {
+    "message": "Etkinleştirildi"
+  },
+  "exit": {
+    "message": "Çıkış"
+  },
+  "expand": {
+    "message": "Genişlet"
+  },
+  "ext_description": {
+    "message": "Her web sitesinden tek tıkla video indirin. HLS, M3U8, DASH, canlı yayın, MP4, WebM desteği. TikTok, Instagram ve daha fazlası."
+  },
+  "ext_name": {
+    "message": "Nova Video İndirici"
+  },
+  "feedback": {
+    "message": "Geri bildirim"
+  },
+  "no_videos": {
+    "message": "Video yok mu?"
+  },
+  "no_video_detected_title": {
+    "message": "Henüz video algılanmadı"
+  },
+  "no_video_detected_desc": {
+    "message": "Videoyu oynatın (reklamları atlayın veya bitmesini bekleyin). Hiçbir şey algılanmazsa «$redetect$» öğesine tıklayın. Hâlâ sonuç yok mu? «$feedback$» öğesine tıklayın.",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Yeniden algıla"
+  },
+  "report": {
+    "message": "Sorun bildir"
+  },
+  "reporting": {
+    "message": "Gönderiliyor..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "Kapat"
+  },
+  "file_access_desc": {
+    "message": "Daha fazla format, daha iyi oynatma. Eklenti ayarlarından «Dosya URL'lerine erişime izin ver» seçeneğini etkinleştirmeniz yeterli."
+  },
+  "file_access_go_settings": {
+    "message": "Ayarlara Git"
+  },
+  "file_access_title": {
+    "message": "Nova Web Player'ı Etkinleştir"
+  },
+  "file_access_use_system_player": {
+    "message": "Sistem Oynatıcısını Kullan"
+  },
+  "file_access_view_downloads": {
+    "message": "İndirilen tüm videoları görüntüle"
+  },
+  "finish": {
+    "message": "Tamamlandı"
+  },
+  "if_available": {
+    "message": "(varsa)"
+  },
+  "language_auto": {
+    "message": "Otomatik (Sistem varsayılanı)"
+  },
+  "language_section": {
+    "message": "Dil"
+  },
+  "live_download_tip": {
+    "message": "Canlı yayın başına 2 saate kadar"
+  },
+  "max_concurrent_downloads": {
+    "message": "Maksimum eşzamanlı indirme sayısı"
+  },
+  "min_file_size": {
+    "message": "Minimum dosya boyutu"
+  },
+  "more": {
+    "message": "Daha fazla"
+  },
+  "open_folder": {
+    "message": "Klasörü aç"
+  },
+  "or_min_duration": {
+    "message": "veya Minimum süre"
+  },
+  "pause": {
+    "message": "Duraklat"
+  },
+  "play": {
+    "message": "Oynat"
+  },
+  "player_file_access_error": {
+    "message": "Nova Web Player’ı kullanmak için eklenti ayarlarından «Dosya URL'lerine erişime izin ver» seçeneğini etkinleştirin"
+  },
+  "playing_in_cast": {
+    "message": "$device$'e video aktarılıyor.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "İşleniyor…"
+  },
+  "quality_1080p": {
+    "message": "1080p (Önerilir)"
+  },
+  "quality_720p": {
+    "message": "720p (Daha hızlı indirme)"
+  },
+  "quality_highest": {
+    "message": "En yüksek (en iyi kalite)"
+  },
+  "resume": {
+    "message": "Devam Et"
+  },
+  "retry": {
+    "message": "Yeniden Dene"
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "saving": {
+    "message": "Kaydediliyor..."
+  },
+  "searching_videos": {
+    "message": "Videolar aranıyor..."
+  },
+  "setting": {
+    "message": "Ayarlar"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "settings_default_player": {
+    "message": "Varsayılan oynatıcı"
+  },
+  "settings_default_player_system": {
+    "message": "Sistem oynatıcısı"
+  },
+  "settings_default_player_system_tip": {
+    "message": "Varsayılan medya oynatıcınızla aç"
+  },
+  "settings_default_player_web": {
+    "message": "Web oynatıcı"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Nova Web Player ile aç"
+  },
+  "settings_playback_shortcuts": {
+    "message": "Oynatma kısayolları"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "Kısayol kullanım talimatları"
+  },
+  "shortcut_key_space": {
+    "message": "Boşluk"
+  },
+  "shortcut_key_double_click": {
+    "message": "Çift tıklama"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "Kenar çift tıklama"
+  },
+  "shortcut_key_click_center": {
+    "message": "Ortaya tıklama"
+  },
+  "shortcut_action_play_pause": {
+    "message": "Oynat / Duraklat"
+  },
+  "shortcut_action_seek": {
+    "message": "Geri / İleri"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10 sn / −10 sn"
+  },
+  "shortcut_action_volume": {
+    "message": "Ses artır / azalt"
+  },
+  "shortcut_action_next_video": {
+    "message": "Sonraki video"
+  },
+  "shortcut_action_prev_video": {
+    "message": "Önceki video"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "Tam ekran aç / kapat"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "Baş / Son"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "%0–%90’a git"
+  },
+  "shortcut_action_mute": {
+    "message": "Sessiz / Sesi aç"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "Pencere içinde pencere aç"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "Oynatma hızı"
+  },
+  "show_notification_complete": {
+    "message": "İndirme tamamlandığında bildirim göster"
+  },
+  "stop": {
+    "message": "Durdur"
+  },
+  "tooltip_clear_completed": {
+    "message": "Tamamlanan indirmeleri temizle"
+  },
+  "tooltip_delete_file": {
+    "message": "Dosyayı sil"
+  },
+  "tooltip_open_original_page": {
+    "message": "Orijinal sayfayı aç"
+  },
+  "tooltip_show_in_folder": {
+    "message": "Klasörde göster"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "Çeviri yükleme testi - kullanmayın"
+  },
+  "unavailable": {
+    "message": "Kullanılamıyor"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Chrome Web Mağazası politikaları nedeniyle kısıtlandı"
+  },
+  "unit_kb": {
+    "message": "KB"
+  },
+  "unit_second": {
+    "message": "Saniye"
+  },
+  "version_section": {
+    "message": "Sürüm"
+  },
+  "video_item": {
+    "message": "Video öğesi"
+  },
+  "video_preview": {
+    "message": "Video önizlemesi"
+  },
+  "video_quality": {
+    "message": "Video Kalitesi"
+  },
+  "websites_not_support": {
+    "message": "Video, politika kısıtlamaları nedeniyle işlenemiyor"
+  },
+  "rate_us": {
+    "message": "Bizi değerlendirin"
+  },
+  "rate_us_dismiss": {
+    "message": "Değerlendirme davetini kapat"
+  },
+  "rate_us_downloads_badge": {
+    "message": "1M+ yükleme"
+  },
+  "rate_us_milestone": {
+    "message": "$count$ video indirildi!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "Yardımcı olduysa 5 yıldızlı bir değerlendirme bizim için çok şey ifade eder"
+  },
+  "player_decode_error": {
+    "message": "Chrome bu dosyayı kod çözemedi. Sistem oynatıcısında hâlâ oynatılabilir."
+  },
+  "player_show_in_folder": {
+    "message": "Klasörde göster"
+  }
+}
