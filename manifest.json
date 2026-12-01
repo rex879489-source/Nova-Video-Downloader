@@ -1,0 +1,196 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_ext_name__",
+  "version": "3.13.0",
+  "description": "__MSG_ext_description__",
+  "default_locale": "en",
+  "optional_permissions": [
+    "downloads.open"
+  ],
+  "permissions": [
+    "webRequest",
+    "webNavigation",
+    "downloads",
+    "notifications",
+    "tabs",
+    "favicon",
+    "contextMenus",
+    "storage",
+    "declarativeNetRequest",
+    "offscreen",
+    "sidePanel"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "background": {
+    "service_worker": "src/pages/background/index.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/pages/popup/index.html",
+    "default_icon": {
+      "16": "icon-128-gray.png",
+      "32": "icon-128-gray.png",
+      "128": "icon-128-gray.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "src/pages/sidepanel/index.html"
+  },
+  "icons": {
+    "128": "icon-128.png"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "all_frames": true,
+      "matches": [
+        "https://*.youtube-nocookie.com/embed/*"
+      ],
+      "js": [
+        "src/pages/contentAllFrameMain/index.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "all_frames": true,
+      "matches": [
+        "*://vimeo.com/*",
+        "*://*.vimeo.com/*",
+        "*://www.tiktok.com/*",
+        "*://tiktok.com/*",
+        "*://*.tiktok.com/*",
+        "https://nepu.xn--6frz82g/*",
+        "*://javrank.com/*",
+        "*://*.javrank.com/*"
+      ],
+      "js": [
+        "src/pages/contentRequestInterceptor/index.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "all_frames": true,
+      "matches": [
+        "*://vimeo.com/*",
+        "*://*.vimeo.com/*",
+        "*://www.youtube.com/*",
+        "*://youtube.com/*",
+        "*://m.youtube.com/*",
+        "*://*.youtube.com/*",
+        "*://iq.com/*",
+        "*://*.iq.com/*",
+        "*://douyin.com/*",
+        "*://*.douyin.com/*",
+        "*://bilibili.tv/*",
+        "*://*.bilibili.tv/*",
+        "*://javrank.com/*",
+        "*://*.javrank.com/*",
+        "https://nepu.xn--6frz82g/*",
+        "https://xtremestream.xyz/*",
+        "https://*.xtremestream.xyz/*"
+      ],
+      "js": [
+        "src/pages/contentWindowBridge/index.js"
+      ],
+      "run_at": "document_end",
+      "world": "MAIN"
+    },
+    {
+      "all_frames": false,
+      "matches": [
+        "*://web.telegram.org/*"
+      ],
+      "js": [
+        "src/pages/contentTelegramTabDownloadMain/index.js"
+      ],
+      "run_at": "document_end",
+      "world": "MAIN"
+    },
+    {
+      "all_frames": true,
+      "matches": [
+        "*://pixabay.com/*",
+        "*://*.pixabay.com/*",
+        "*://mixkit.co/*",
+        "*://*.mixkit.co/*",
+        "*://freesound.org/*",
+        "*://*.freesound.org/*",
+        "*://musopen.org/*",
+        "*://*.musopen.org/*",
+        "*://freemusicarchive.org/*",
+        "*://*.freemusicarchive.org/*",
+        "*://bandcamp.com/*",
+        "*://*.bandcamp.com/*"
+      ],
+      "js": [
+        "src/pages/contentAllHostFrameMain/index.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "all_frames": true,
+      "matches": [
+        "*://soundcloud.com/*",
+        "*://*.soundcloud.com/*"
+      ],
+      "js": [
+        "src/pages/contentSoundCloudFrameMain/index.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "all_frames": true,
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/pages/contentAllFrameStart/index.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "all_frames": true,
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/pages/contentAllFrame/index.js"
+      ],
+      "run_at": "document_end"
+    },
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/pages/contentVideoTopNotice/index.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/js/*.js",
+        "assets/css/*.css",
+        "icon-128.png",
+        "icon-128-gray.png",
+        "fonts/*",
+        "libav/*",
+        "images/*"
+      ],
+      "matches": [
+        "*://*/*"
+      ]
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAo8ZlONvbw3MnEdB7m2cdQAIoLAZ6jfMYqtq56fJmHG656HwZc2dijsRC5wcT5HSz4l8skpBGOVYwBmm2FfWW+KKXGRqgy14xnC2gGelGWReSDD4bTkjSBAmx980wEcPsXwjWWs91UdJ1p8dxlpSc5CIfh72QUhvUDwYedneY4l6mZU/4/1TgIwg/pKXUCC9ZyyOV2H65i6H4Xi8Q0suFyw0fQ0AjV5lrCyN/N8EmJpcBceF6VjYNBgQApSoHHbPxGQGqoiSDLIrC53GXFz+DDfkPxy9FCLJpjdv23auzoQeQCJjdJhc/WNLL1SjzmZJWHZ2IY/vFr7TRXLNJEw/trwIDAQAB"
+}
