@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "다운로드 안내"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "모바일용 Firefox의 API 제한으로 인해 다운로드가 100%에 도달하면 “기기에 저장”을 눌러 과정을 완료해 주세요. 잊지 마세요"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "확인"
+  },
+  "android_save_guide_title": {
+    "message": "한 단계만 더"
+  },
+  "android_save_guide_description": {
+    "message": "Firefox의 제한으로 인해 각 다운로드가 완료되면「기기에 저장」을 탭하세요"
+  },
+  "android_save_to_device": {
+    "message": "기기에 저장"
+  },
+  "back": {
+    "message": "뒤로"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "change_location": {
+    "message": "변경"
+  },
+  "clear_completed": {
+    "message": "완료된 항목 삭제"
+  },
+  "close": {
+    "message": "닫기"
+  },
+  "collapse": {
+    "message": "축소"
+  },
+  "copied": {
+    "message": "복사됨"
+  },
+  "copy_audio_link": {
+    "message": "링크 복사 (오디오만)"
+  },
+  "copy_link": {
+    "message": "링크 복사"
+  },
+  "copy_original_link": {
+    "message": "원본 페이지 링크 복사"
+  },
+  "copy_video_link": {
+    "message": "링크 복사 (동영상만)"
+  },
+  "default_location": {
+    "message": "기본값"
+  },
+  "delete": {
+    "message": "삭제"
+  },
+  "delete_file_desc": {
+    "message": "이 파일은 영구적으로 삭제되며 복구할 수 없습니다"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "다운로드 기록을 지울까요?"
+  },
+  "firefox_android_remove_record": {
+    "message": "이 기록만 지워집니다. 동영상을 삭제하려면 Firefox에서 다운로드를 여세요."
+  },
+  "remove": {
+    "message": "지우기"
+  },
+  "delete_file_title": {
+    "message": "파일을 삭제하시겠습니까?"
+  },
+  "detection_filter": {
+    "message": "탐지 필터"
+  },
+  "disabled": {
+    "message": "비활성화됨"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "재생할 수 없음"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "Android용 Firefox의 제한으로 인해 Firefox의 다운로드에서 동영상을 열어 주세요"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "확인"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "Firefox for Android의 제한으로 인해 각 다운로드가 완료되면「기기에 저장」을 탭하세요. 그런 다음 Firefox의「다운로드」에서 저장된 동영상을 여세요."
+  },
+  "theme_section": {
+    "message": "테마"
+  },
+  "theme_system": {
+    "message": "시스템"
+  },
+  "theme_dark": {
+    "message": "다크"
+  },
+  "theme_light": {
+    "message": "라이트"
+  },
+  "display_video_button": {
+    "message": "비디오 표시 버튼"
+  },
+  "download": {
+    "message": "다운로드"
+  },
+  "download_audio": {
+    "message": "오디오 다운로드"
+  },
+  "download_complete": {
+    "message": "다운로드 완료"
+  },
+  "download_failed_retry": {
+    "message": "다운로드에 실패했습니다. 다시 시도해 주세요."
+  },
+  "download_failed_progress": {
+    "message": "다운로드에 실패했습니다. $progress$%까지 다운로드됨",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "다운로드한 클립 저장"
+  },
+  "download_location": {
+    "message": "다운로드 위치"
+  },
+  "download_subdir_label": {
+    "message": "하위 디렉토리"
+  },
+  "download_subdir_placeholder": {
+    "message": "비디오/"
+  },
+  "downloads_section": {
+    "message": "다운로드"
+  },
+  "edit_title": {
+    "message": "제목 수정"
+  },
+  "empty_state_desc": {
+    "message": "비디오가 있는 웹페이지를 열어 감지를 시작하세요. 인기 사이트를 사용해 보세요"
+  },
+  "empty_state_title": {
+    "message": "감지된 비디오 없음"
+  },
+  "enabled": {
+    "message": "활성화됨"
+  },
+  "exit": {
+    "message": "종료"
+  },
+  "expand": {
+    "message": "확장"
+  },
+  "ext_description": {
+    "message": "TikTok, Instagram 등 모든 웹사이트에서 원클릭 동영상 다운로드. HLS, M3U8, DASH, 라이브 스트리밍, MP4, WebM 지원."
+  },
+  "ext_name": {
+    "message": "Nova 동영상 다운로더"
+  },
+  "feedback": {
+    "message": "피드백"
+  },
+  "no_videos": {
+    "message": "동영상이 없나요?"
+  },
+  "no_video_detected_title": {
+    "message": "아직 동영상이 감지되지 않았습니다"
+  },
+  "no_video_detected_desc": {
+    "message": "동영상을 재생하세요(광고가 있으면 건너뛰거나 끝날 때까지 기다리세요). 감지되지 않으면 「$redetect$」를 클릭하세요. 그래도 결과가 없으면 「$feedback$」를 클릭하세요.",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "다시 감지"
+  },
+  "report": {
+    "message": "문제 신고"
+  },
+  "reporting": {
+    "message": "전송 중..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "닫기"
+  },
+  "file_access_desc": {
+    "message": "더 많은 형식, 더 나은 재생. 확장 프로그램 설정에서 '파일 URL에 대한 액세스 허용'을 활성화하세요."
+  },
+  "file_access_go_settings": {
+    "message": "설정으로 이동"
+  },
+  "file_access_title": {
+    "message": "Nova 웹 플레이어 활성화"
+  },
+  "file_access_use_system_player": {
+    "message": "시스템 플레이어 사용"
+  },
+  "file_access_view_downloads": {
+    "message": "다운로드한 모든 동영상 보기"
+  },
+  "finish": {
+    "message": "완료"
+  },
+  "if_available": {
+    "message": "(사용 가능한 경우)"
+  },
+  "language_auto": {
+    "message": "자동 (시스템 기본값)"
+  },
+  "language_section": {
+    "message": "언어"
+  },
+  "live_download_tip": {
+    "message": "라이브 스트리밍당 최대 2시간"
+  },
+  "max_concurrent_downloads": {
+    "message": "최대 동시 다운로드 수"
+  },
+  "min_file_size": {
+    "message": "최소 파일 크기"
+  },
+  "more": {
+    "message": "더 보기"
+  },
+  "open_folder": {
+    "message": "폴더 열기"
+  },
+  "or_min_duration": {
+    "message": "또는 최소 지속 시간"
+  },
+  "pause": {
+    "message": "일시 정지"
+  },
+  "play": {
+    "message": "재생"
+  },
+  "player_file_access_error": {
+    "message": "Nova Web Player를 사용하려면 확장 프로그램 설정에서 '파일 URL에 대한 액세스 허용'을 활성화하세요"
+  },
+  "playing_in_cast": {
+    "message": "$device$에 비디오가 전송되고 있습니다.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "처리 중…"
+  },
+  "quality_1080p": {
+    "message": "1080p (권장 사항)"
+  },
+  "quality_720p": {
+    "message": "720p (더 빠른 다운로드)"
+  },
+  "quality_highest": {
+    "message": "최고 품질"
+  },
+  "resume": {
+    "message": "재개"
+  },
+  "retry": {
+    "message": "다시 시도"
+  },
+  "save": {
+    "message": "저장"
+  },
+  "saving": {
+    "message": "저장 중..."
+  },
+  "searching_videos": {
+    "message": "비디오를 검색 중입니다..."
+  },
+  "setting": {
+    "message": "설정"
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "settings_default_player": {
+    "message": "기본 플레이어"
+  },
+  "settings_default_player_system": {
+    "message": "시스템 플레이어"
+  },
+  "settings_default_player_system_tip": {
+    "message": "기본 미디어 플레이어로 열기"
+  },
+  "settings_default_player_web": {
+    "message": "웹 플레이어"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Nova Web Player로 열기"
+  },
+  "settings_playback_shortcuts": {
+    "message": "재생 단축키"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "단축키 사용 안내"
+  },
+  "shortcut_key_space": {
+    "message": "스페이스"
+  },
+  "shortcut_key_double_click": {
+    "message": "더블 클릭"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "양쪽 더블 클릭"
+  },
+  "shortcut_key_click_center": {
+    "message": "중앙 클릭"
+  },
+  "shortcut_action_play_pause": {
+    "message": "재생 / 일시정지"
+  },
+  "shortcut_action_seek": {
+    "message": "뒤로 / 앞으로 이동"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10초 / −10초"
+  },
+  "shortcut_action_volume": {
+    "message": "볼륨 높이기 / 낮추기"
+  },
+  "shortcut_action_next_video": {
+    "message": "다음 동영상"
+  },
+  "shortcut_action_prev_video": {
+    "message": "이전 동영상"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "전체 화면 전환"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "시작 / 끝"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "0%–90%로 이동"
+  },
+  "shortcut_action_mute": {
+    "message": "음소거 / 해제"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "PIP 열기"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "재생 속도"
+  },
+  "show_notification_complete": {
+    "message": "다운로드가 완료되면 알림을 표시합니다."
+  },
+  "stop": {
+    "message": "중지"
+  },
+  "tooltip_clear_completed": {
+    "message": "완료된 다운로드 지우기"
+  },
+  "tooltip_delete_file": {
+    "message": "파일 삭제"
+  },
+  "tooltip_open_original_page": {
+    "message": "원본 페이지 열기"
+  },
+  "tooltip_show_in_folder": {
+    "message": "폴더에 표시"
+  },
+  "tooltip_web_player": {
+    "message": "Nova 웹 플레이어"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "번역 업로드 테스트 - 사용하지 마세요"
+  },
+  "unavailable": {
+    "message": "사용할 수 없음"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Chrome 웹 스토어 정책에 따라 제한됨"
+  },
+  "unit_kb": {
+    "message": "KB"
+  },
+  "unit_second": {
+    "message": "초"
+  },
+  "version_section": {
+    "message": "버전"
+  },
+  "video_item": {
+    "message": "비디오 항목"
+  },
+  "video_preview": {
+    "message": "비디오 미리보기"
+  },
+  "video_quality": {
+    "message": "비디오 품질"
+  },
+  "websites_not_support": {
+    "message": "정책 제한으로 인해 비디오를 처리할 수 없습니다."
+  },
+  "rate_us": {
+    "message": "평가하기"
+  },
+  "rate_us_dismiss": {
+    "message": "평가 안내 닫기"
+  },
+  "rate_us_downloads_badge": {
+    "message": "100만+ 설치"
+  },
+  "rate_us_milestone": {
+    "message": "동영상 $count$개를 다운로드했습니다!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "도움이 되었다면 별 5개 리뷰를 남겨 주세요"
+  },
+  "player_decode_error": {
+    "message": "Chrome에서 이 파일을 디코딩할 수 없습니다. 시스템 플레이어에서는 재생될 수 있습니다."
+  },
+  "player_show_in_folder": {
+    "message": "폴더에 표시"
+  }
+}
