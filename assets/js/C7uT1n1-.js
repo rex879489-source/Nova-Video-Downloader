@@ -1,0 +1,1 @@
+const u="msgCloseSenderTab",S="VD_GET_TAB_INFO",a="msgGetRecentTabs";function o(){return!1}function T(){return!1}export{u as R,S as a,a as b,T as c,o as i};
