@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "Avviso di download"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "A causa delle limitazioni API di Firefox per dispositivi mobili, quando il download raggiunge il 100%, tocca “Salva sul dispositivo” per completare il processo. Non dimenticarlo"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "Conferma"
+  },
+  "android_save_guide_title": {
+    "message": "Ancora un passaggio"
+  },
+  "android_save_guide_description": {
+    "message": "A causa delle limitazioni di Firefox, tocca «Salva sul dispositivo» al termine di ogni download"
+  },
+  "android_save_to_device": {
+    "message": "Salva sul dispositivo"
+  },
+  "back": {
+    "message": "Indietro"
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "change_location": {
+    "message": "Cambia"
+  },
+  "clear_completed": {
+    "message": "Completato"
+  },
+  "close": {
+    "message": "Chiudi"
+  },
+  "collapse": {
+    "message": "Comprimi"
+  },
+  "copied": {
+    "message": "Copiato"
+  },
+  "copy_audio_link": {
+    "message": "Copia link (solo audio)"
+  },
+  "copy_link": {
+    "message": "Copia link"
+  },
+  "copy_original_link": {
+    "message": "Copia link originale"
+  },
+  "copy_video_link": {
+    "message": "Copia link (solo video)"
+  },
+  "default_location": {
+    "message": "Predefinito"
+  },
+  "delete": {
+    "message": "Elimina"
+  },
+  "delete_file_desc": {
+    "message": "Questo file verrà eliminato definitivamente e non potrà essere recuperato"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "Rimuovere la voce dei download?"
+  },
+  "firefox_android_remove_record": {
+    "message": "Verrà rimossa solo questa voce. Per eliminare il video, apri i download in Firefox."
+  },
+  "remove": {
+    "message": "Rimuovi"
+  },
+  "delete_file_title": {
+    "message": "Eliminare il file?"
+  },
+  "detection_filter": {
+    "message": "Filtro di rilevamento"
+  },
+  "disabled": {
+    "message": "Disabilitato"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "Riproduzione non disponibile"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "A causa delle limitazioni di Firefox per Android, apri i video dalla sezione Download di Firefox"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "OK"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "A causa delle limitazioni di Firefox per Android, tocca「Salva sul dispositivo」al termine di ogni download. Poi apri il video salvato da「Download」di Firefox."
+  },
+  "theme_section": {
+    "message": "Tema"
+  },
+  "theme_system": {
+    "message": "Sistema"
+  },
+  "theme_dark": {
+    "message": "Scuro"
+  },
+  "theme_light": {
+    "message": "Chiaro"
+  },
+  "display_video_button": {
+    "message": "Pulsante per la visualizzazione del video"
+  },
+  "download": {
+    "message": "Scarica"
+  },
+  "download_audio": {
+    "message": "Scarica audio"
+  },
+  "download_complete": {
+    "message": "Download completato"
+  },
+  "download_failed_retry": {
+    "message": "Download non riuscito. Riprova."
+  },
+  "download_failed_progress": {
+    "message": "Download non riuscito. Scaricato il $progress$%",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "Salva i clip scaricati"
+  },
+  "download_location": {
+    "message": "Posizione del download"
+  },
+  "download_subdir_label": {
+    "message": "Sottodirectory"
+  },
+  "download_subdir_placeholder": {
+    "message": "Video/"
+  },
+  "downloads_section": {
+    "message": "Download"
+  },
+  "edit_title": {
+    "message": "Modifica titolo"
+  },
+  "empty_state_desc": {
+    "message": "Apri una pagina web con contenuti video per avviare il rilevamento. Prova i siti più popolari"
+  },
+  "empty_state_title": {
+    "message": "Nessun video rilevato"
+  },
+  "enabled": {
+    "message": "Abilitato"
+  },
+  "exit": {
+    "message": "Uscita"
+  },
+  "expand": {
+    "message": "Espandi"
+  },
+  "ext_description": {
+    "message": "Scarica video da qualsiasi sito con un clic. Supporta HLS, M3U8, DASH, dirette, MP4, WebM. Funziona su TikTok, Instagram e altri"
+  },
+  "ext_name": {
+    "message": "Nova Downloader di Video"
+  },
+  "feedback": {
+    "message": "Commenti"
+  },
+  "no_videos": {
+    "message": "Nessun video?"
+  },
+  "no_video_detected_title": {
+    "message": "Nessun video rilevato al momento"
+  },
+  "no_video_detected_desc": {
+    "message": "Riproduci il video (salta gli annunci o attendi che finiscano). Se non viene rilevato nulla, fai clic su «$redetect$». Ancora nessun risultato? Fai clic su «$feedback$».",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Rileva di nuovo"
+  },
+  "report": {
+    "message": "Segnala un problema"
+  },
+  "reporting": {
+    "message": "Invio in corso..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "Chiudi"
+  },
+  "file_access_desc": {
+    "message": "Più formati, riproduzione migliore. Attiva «Consenti l'accesso agli URL dei file» nelle impostazioni dell'estensione."
+  },
+  "file_access_go_settings": {
+    "message": "Vai alle impostazioni"
+  },
+  "file_access_title": {
+    "message": "Abilita Nova Web Player"
+  },
+  "file_access_use_system_player": {
+    "message": "Usa il lettore di sistema"
+  },
+  "file_access_view_downloads": {
+    "message": "Visualizza tutti i video scaricati"
+  },
+  "finish": {
+    "message": "Completato"
+  },
+  "if_available": {
+    "message": "(se disponibile)"
+  },
+  "language_auto": {
+    "message": "Auto (predefinito di sistema)"
+  },
+  "language_section": {
+    "message": "Lingua"
+  },
+  "live_download_tip": {
+    "message": "Fino a 2 ore per live streaming"
+  },
+  "max_concurrent_downloads": {
+    "message": "Download simultanei massimi"
+  },
+  "min_file_size": {
+    "message": "Dimensione minima del file"
+  },
+  "more": {
+    "message": "Altro"
+  },
+  "open_folder": {
+    "message": "Apri cartella"
+  },
+  "or_min_duration": {
+    "message": "o Durata min"
+  },
+  "pause": {
+    "message": "Pausa"
+  },
+  "play": {
+    "message": "Riproduci"
+  },
+  "player_file_access_error": {
+    "message": "Per usare Nova Web Player, attiva «Consenti l'accesso agli URL dei file» nelle impostazioni dell’estensione"
+  },
+  "playing_in_cast": {
+    "message": "Il video è in streaming su $device$.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "In corso di elaborazione…"
+  },
+  "quality_1080p": {
+    "message": "1080p (Consigliato)"
+  },
+  "quality_720p": {
+    "message": "720p (Download più veloce)"
+  },
+  "quality_highest": {
+    "message": "Più alta (migliore qualità)"
+  },
+  "resume": {
+    "message": "Riprendi"
+  },
+  "retry": {
+    "message": "Riprova"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "saving": {
+    "message": "Salvataggio in corso..."
+  },
+  "searching_videos": {
+    "message": "Ricerca di video in corso..."
+  },
+  "setting": {
+    "message": "Impostazioni"
+  },
+  "settings": {
+    "message": "Impostazioni"
+  },
+  "settings_default_player": {
+    "message": "Lettore predefinito"
+  },
+  "settings_default_player_system": {
+    "message": "Lettore di sistema"
+  },
+  "settings_default_player_system_tip": {
+    "message": "Apri con il tuo lettore multimediale predefinito"
+  },
+  "settings_default_player_web": {
+    "message": "Lettore web"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Apri con Nova Web Player"
+  },
+  "settings_playback_shortcuts": {
+    "message": "Scorciatoie di riproduzione"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "Istruzioni per l’uso delle scorciatoie"
+  },
+  "shortcut_key_space": {
+    "message": "Spazio"
+  },
+  "shortcut_key_double_click": {
+    "message": "Doppio clic"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "Doppio clic laterale"
+  },
+  "shortcut_key_click_center": {
+    "message": "Clic al centro"
+  },
+  "shortcut_action_play_pause": {
+    "message": "Riproduci / Pausa"
+  },
+  "shortcut_action_seek": {
+    "message": "Indietro / Avanti"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10 s / −10 s"
+  },
+  "shortcut_action_volume": {
+    "message": "Volume su / giù"
+  },
+  "shortcut_action_next_video": {
+    "message": "Video successivo"
+  },
+  "shortcut_action_prev_video": {
+    "message": "Video precedente"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "Schermo intero on / off"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "Inizio / Fine"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "Vai a 0%–90%"
+  },
+  "shortcut_action_mute": {
+    "message": "Muto / Audio"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "Apri picture-in-picture"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "Velocità di riproduzione"
+  },
+  "show_notification_complete": {
+    "message": "Mostra una notifica quando il download è completo"
+  },
+  "stop": {
+    "message": "Arresta"
+  },
+  "tooltip_clear_completed": {
+    "message": "Cancella download completati"
+  },
+  "tooltip_delete_file": {
+    "message": "Elimina file"
+  },
+  "tooltip_open_original_page": {
+    "message": "Apri pagina originale"
+  },
+  "tooltip_show_in_folder": {
+    "message": "Mostra nella cartella"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "Test di caricamento della traduzione - non usare"
+  },
+  "unavailable": {
+    "message": "Non disponibile"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Limitato dalle norme del Chrome Web Store"
+  },
+  "unit_kb": {
+    "message": "KB"
+  },
+  "unit_second": {
+    "message": "Secondo"
+  },
+  "version_section": {
+    "message": "Versione"
+  },
+  "video_item": {
+    "message": "Elemento video"
+  },
+  "video_preview": {
+    "message": "Anteprima video"
+  },
+  "video_quality": {
+    "message": "Qualità video"
+  },
+  "websites_not_support": {
+    "message": "Il video non può essere elaborato a causa di restrizioni di policy"
+  },
+  "rate_us": {
+    "message": "Valutaci"
+  },
+  "rate_us_dismiss": {
+    "message": "Chiudi l'invito alla valutazione"
+  },
+  "rate_us_downloads_badge": {
+    "message": "1M+ installazioni"
+  },
+  "rate_us_milestone": {
+    "message": "$count$ video scaricati!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "Se ti è stato utile, una recensione a 5 stelle significherebbe molto"
+  },
+  "player_decode_error": {
+    "message": "Chrome non è riuscito a decodificare questo file. Potrebbe comunque riprodursi nel lettore di sistema."
+  },
+  "player_show_in_folder": {
+    "message": "Mostra nella cartella"
+  }
+}
