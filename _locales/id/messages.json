@@ -1,0 +1,442 @@
+{
+  "firefox_android_first_download_title": {
+    "message": "Pemberitahuan Unduhan"
+  },
+  "firefox_android_first_download_notice": {
+    "message": "Karena keterbatasan API di Firefox untuk seluler, setelah unduhan mencapai 100%, ketuk “Simpan ke perangkat” untuk menyelesaikan prosesnya. Jangan lupa"
+  },
+  "firefox_android_first_download_confirm": {
+    "message": "Konfirmasi"
+  },
+  "android_save_guide_title": {
+    "message": "Satu langkah lagi"
+  },
+  "android_save_guide_description": {
+    "message": "Karena keterbatasan Firefox, ketuk「Simpan ke perangkat」setelah setiap unduhan selesai"
+  },
+  "android_save_to_device": {
+    "message": "Simpan ke perangkat"
+  },
+  "back": {
+    "message": "Kembali"
+  },
+  "cancel": {
+    "message": "Batalkan"
+  },
+  "change_location": {
+    "message": "Ubah"
+  },
+  "clear_completed": {
+    "message": "Hapus yang sudah selesai"
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "collapse": {
+    "message": "Tutup"
+  },
+  "copied": {
+    "message": "Disalin"
+  },
+  "copy_audio_link": {
+    "message": "Salin Tautan (hanya audio)"
+  },
+  "copy_link": {
+    "message": "Salin Tautan"
+  },
+  "copy_original_link": {
+    "message": "Salin Tautan Asli"
+  },
+  "copy_video_link": {
+    "message": "Salin Tautan (hanya video)"
+  },
+  "default_location": {
+    "message": "Standar"
+  },
+  "delete": {
+    "message": "Hapus"
+  },
+  "delete_file_desc": {
+    "message": "File ini akan dihapus secara permanen dan tidak dapat dipulihkan"
+  },
+  "firefox_android_remove_record_title": {
+    "message": "Hapus riwayat unduhan ini?"
+  },
+  "firefox_android_remove_record": {
+    "message": "Hanya entri ini yang akan dihapus. Untuk menghapus videonya, buka Unduhan di Firefox."
+  },
+  "remove": {
+    "message": "Hapus"
+  },
+  "delete_file_title": {
+    "message": "Hapus file?"
+  },
+  "detection_filter": {
+    "message": "Filter Deteksi"
+  },
+  "disabled": {
+    "message": "Dinonaktifkan"
+  },
+  "firefox_android_playback_unavailable_title": {
+    "message": "Pemutaran Tidak Tersedia"
+  },
+  "firefox_android_open_downloads_hint": {
+    "message": "Karena keterbatasan Firefox untuk Android, silakan buka video dari Unduhan Firefox"
+  },
+  "firefox_android_downloads_acknowledge": {
+    "message": "OK"
+  },
+  "firefox_android_open_from_downloads": {
+    "message": "Karena keterbatasan Firefox for Android, ketuk「Simpan ke perangkat」setelah setiap unduhan selesai. Lalu buka video yang disimpan dari「Unduhan」Firefox."
+  },
+  "theme_section": {
+    "message": "Tema"
+  },
+  "theme_system": {
+    "message": "Sistem"
+  },
+  "theme_dark": {
+    "message": "Gelap"
+  },
+  "theme_light": {
+    "message": "Terang"
+  },
+  "display_video_button": {
+    "message": "Tampilkan Tombol Video"
+  },
+  "download": {
+    "message": "Unduh"
+  },
+  "download_audio": {
+    "message": "Unduh Audio"
+  },
+  "download_complete": {
+    "message": "Pengunduhan selesai"
+  },
+  "download_failed_retry": {
+    "message": "Pengunduhan gagal. Silakan coba lagi."
+  },
+  "download_failed_progress": {
+    "message": "Pengunduhan gagal. $progress$% telah diunduh",
+    "placeholders": {
+      "progress": {
+        "content": "$1"
+      }
+    }
+  },
+  "save_downloaded_clips": {
+    "message": "Simpan klip yang diunduh"
+  },
+  "download_location": {
+    "message": "Lokasi Unduhan"
+  },
+  "download_subdir_label": {
+    "message": "Subdirektori"
+  },
+  "download_subdir_placeholder": {
+    "message": "Video/"
+  },
+  "downloads_section": {
+    "message": "Unduhan"
+  },
+  "edit_title": {
+    "message": "Ubah judul"
+  },
+  "empty_state_desc": {
+    "message": "Buka halaman web dengan video untuk memulai deteksi, coba situs populer"
+  },
+  "empty_state_title": {
+    "message": "Tidak ada video terdeteksi"
+  },
+  "enabled": {
+    "message": "Diaktifkan"
+  },
+  "exit": {
+    "message": "Keluar"
+  },
+  "expand": {
+    "message": "Perluas"
+  },
+  "ext_description": {
+    "message": "Unduh video sekali klik dari situs apa pun. Mendukung HLS, M3U8, DASH, live, MP4, WebM. Cocok untuk TikTok, Instagram, dan lainnya"
+  },
+  "ext_name": {
+    "message": "Nova Pengunduh Video"
+  },
+  "feedback": {
+    "message": "Umpan Balik"
+  },
+  "no_videos": {
+    "message": "Tidak ada video?"
+  },
+  "no_video_detected_title": {
+    "message": "Belum ada video yang terdeteksi"
+  },
+  "no_video_detected_desc": {
+    "message": "Putar videonya (lewati iklan atau tunggu hingga selesai). Jika tidak terdeteksi, klik «$redetect$». Masih tidak ada hasil? Klik «$feedback$».",
+    "placeholders": {
+      "redetect": {
+        "content": "$1"
+      },
+      "feedback": {
+        "content": "$2"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Deteksi ulang"
+  },
+  "report": {
+    "message": "Laporkan masalah"
+  },
+  "reporting": {
+    "message": "Mengirim..."
+  },
+  "report_thanks": {
+    "message": "thanks～"
+  },
+  "file_access_close": {
+    "message": "Tutup"
+  },
+  "file_access_desc": {
+    "message": "Lebih banyak format, pemutaran lebih baik. Cukup aktifkan \"Izinkan akses ke URL file\" di pengaturan ekstensi."
+  },
+  "file_access_go_settings": {
+    "message": "Buka Pengaturan"
+  },
+  "file_access_title": {
+    "message": "Aktifkan Nova Web Player"
+  },
+  "file_access_use_system_player": {
+    "message": "Gunakan Pemutar Sistem"
+  },
+  "file_access_view_downloads": {
+    "message": "Lihat semua video yang diunduh"
+  },
+  "finish": {
+    "message": "Selesai"
+  },
+  "if_available": {
+    "message": "(jika tersedia)"
+  },
+  "language_auto": {
+    "message": "Otomatis (Default sistem)"
+  },
+  "language_section": {
+    "message": "Bahasa"
+  },
+  "live_download_tip": {
+    "message": "Hingga 2 jam per siaran langsung"
+  },
+  "max_concurrent_downloads": {
+    "message": "Jumlah unduhan bersamaan maksimum"
+  },
+  "min_file_size": {
+    "message": "Ukuran file minimum"
+  },
+  "more": {
+    "message": "Lebih banyak"
+  },
+  "open_folder": {
+    "message": "Buka folder"
+  },
+  "or_min_duration": {
+    "message": "atau Durasi minimum"
+  },
+  "pause": {
+    "message": "Jeda"
+  },
+  "play": {
+    "message": "Putar"
+  },
+  "player_file_access_error": {
+    "message": "Untuk menggunakan Nova Web Player, aktifkan \"Izinkan akses ke URL file\" di pengaturan ekstensi"
+  },
+  "playing_in_cast": {
+    "message": "Video sedang diputar ke $device$.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "processing": {
+    "message": "Sedang memproses…"
+  },
+  "quality_1080p": {
+    "message": "1080p (Disarankan)"
+  },
+  "quality_720p": {
+    "message": "720p (Unduh lebih cepat)"
+  },
+  "quality_highest": {
+    "message": "Tertinggi (Kualitas terbaik)"
+  },
+  "resume": {
+    "message": "Lanjutkan"
+  },
+  "retry": {
+    "message": "Coba lagi"
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "saving": {
+    "message": "Menyimpan..."
+  },
+  "searching_videos": {
+    "message": "Mencari video..."
+  },
+  "setting": {
+    "message": "Pengaturan"
+  },
+  "settings": {
+    "message": "Pengaturan"
+  },
+  "settings_default_player": {
+    "message": "Pemutar default"
+  },
+  "settings_default_player_system": {
+    "message": "Pemutar sistem"
+  },
+  "settings_default_player_system_tip": {
+    "message": "Buka dengan pemutar media default Anda"
+  },
+  "settings_default_player_web": {
+    "message": "Pemutar web"
+  },
+  "settings_default_player_web_tip": {
+    "message": "Buka dengan Nova Web Player"
+  },
+  "settings_playback_shortcuts": {
+    "message": "Pintasan pemutaran"
+  },
+  "settings_shortcut_usage_instructions": {
+    "message": "Petunjuk penggunaan pintasan"
+  },
+  "shortcut_key_space": {
+    "message": "Spasi"
+  },
+  "shortcut_key_double_click": {
+    "message": "Klik dua kali"
+  },
+  "shortcut_key_side_double_click": {
+    "message": "Klik dua kali di sisi"
+  },
+  "shortcut_key_click_center": {
+    "message": "Klik tengah"
+  },
+  "shortcut_action_play_pause": {
+    "message": "Putar / Jeda"
+  },
+  "shortcut_action_seek": {
+    "message": "Mundur / Maju"
+  },
+  "shortcut_action_seek_10s": {
+    "message": "+10 dtk / −10 dtk"
+  },
+  "shortcut_action_volume": {
+    "message": "Volume naik / turun"
+  },
+  "shortcut_action_next_video": {
+    "message": "Video berikutnya"
+  },
+  "shortcut_action_prev_video": {
+    "message": "Video sebelumnya"
+  },
+  "shortcut_action_fullscreen": {
+    "message": "Masuk / keluar layar penuh"
+  },
+  "shortcut_action_beginning_end": {
+    "message": "Awal / Akhir"
+  },
+  "shortcut_action_jump_percent": {
+    "message": "Lompat ke 0%–90%"
+  },
+  "shortcut_action_mute": {
+    "message": "Bisukan / bunyikan"
+  },
+  "shortcut_action_miniplayer": {
+    "message": "Buka gambar dalam gambar"
+  },
+  "shortcut_action_playback_speed": {
+    "message": "Kecepatan putar"
+  },
+  "show_notification_complete": {
+    "message": "Tampilkan notifikasi saat pengunduhan selesai"
+  },
+  "stop": {
+    "message": "Berhenti"
+  },
+  "tooltip_clear_completed": {
+    "message": "Hapus unduhan yang selesai"
+  },
+  "tooltip_delete_file": {
+    "message": "Hapus file"
+  },
+  "tooltip_open_original_page": {
+    "message": "Buka halaman asli"
+  },
+  "tooltip_show_in_folder": {
+    "message": "Tampilkan di folder"
+  },
+  "tooltip_web_player": {
+    "message": "Nova Web Player"
+  },
+  "trans_upload_zip_test_do_not_use": {
+    "message": "Tes unggah terjemahan - jangan digunakan"
+  },
+  "unavailable": {
+    "message": "Tidak tersedia"
+  },
+  "unavailable_policy_tooltip": {
+    "message": "Dibatasi oleh kebijakan Chrome Web Store"
+  },
+  "unit_kb": {
+    "message": "KB"
+  },
+  "unit_second": {
+    "message": "Detik"
+  },
+  "version_section": {
+    "message": "Versi"
+  },
+  "video_item": {
+    "message": "Item video"
+  },
+  "video_preview": {
+    "message": "Pratinjau video"
+  },
+  "video_quality": {
+    "message": "Kualitas Video"
+  },
+  "websites_not_support": {
+    "message": "Video tidak dapat diproses karena pembatasan kebijakan"
+  },
+  "rate_us": {
+    "message": "Nilai kami"
+  },
+  "rate_us_dismiss": {
+    "message": "Tutup undangan penilaian"
+  },
+  "rate_us_downloads_badge": {
+    "message": "1M+ pemasangan"
+  },
+  "rate_us_milestone": {
+    "message": "$count$ video diunduh!",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rate_us_review_hint": {
+    "message": "Jika membantu, ulasan 5 bintang akan sangat berarti bagi kami"
+  },
+  "player_decode_error": {
+    "message": "Chrome tidak dapat mendekode file ini. File mungkin masih dapat diputar di pemutar sistem."
+  },
+  "player_show_in_folder": {
+    "message": "Tampilkan di folder"
+  }
+}
